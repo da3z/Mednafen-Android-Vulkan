@@ -1,0 +1,16 @@
+{
+  "serial": "android16-device",
+  "display": 0,
+  "server": "gs.emu-land.net",
+  "port": 4046,
+  "passed": true,
+  "tests": [
+    {
+      "case": "gg",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-gg-repeat\\gg\\result.json",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "apk_sha256": "8658d2760c4404bfc848af49ad83745897e939115b1cee8b5333484b38965ed6",
+  "device": "Retroid Pocket Duo",
+  "android_api": 36,
+  "abi": "arm64-v8a",
+  "display": 0,
+  "native_libraries_identical_to_cli": true,
+  "netplay": {
+    "passed": true,
+    "module": "nes",
+    "sessions": 4,
+    "shared_input_records": 7042,
+    "sound": true,
+    "sound_volume": 100,
+    "overlay_open_all_sessions": true
+  },
+  "smoke": {
+    "passed": true,
+    "cases": [
+      "nes",
+      "psx",
+      "ss"
+    ]
+  },
+  "ui": {
+    "theme_switch_and_persistence": "previous frontend UI validation, unchanged theme implementation",
+    "config_edit": "previous frontend UI validation",
+    "launch_latest_apk": true,
+    "controls_wizard_prompt": "Gamepad 1: UP",
+    "controls_menu_dismissed": true,
+    "controls_sdl_state": "RESUMED",
+    "physical_mapping_completion": "not automated",
+    "additional_folders": "implemented; interactive add/remove not validated"
+  },
+  "system_media_volume": {
+    "index": 4,
+    "max": 15
+  },
+  "bios_or_rom_in_apk": false,
+  "final_audio_netplay": {
+    "passed": true,
+    "cases": 13,
+    "sessions": 52,
+    "shared_input_records": 136499,
+    "android_sound_volume": 100,
+    "desktop_sound_volume": 0,
+    "report": "artifacts/netplay/final-all-audio/final-audit.json"
+  }
+}

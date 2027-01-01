@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "closed_movies": 50,
+  "truncated_variants": 350,
+  "checks": "Live parser matches strict closed parser and never invents commands from tested partial tails."
+}

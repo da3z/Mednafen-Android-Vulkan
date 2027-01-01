@@ -1,0 +1,70 @@
+{
+  "nes": {
+    "source": "clean-outline/19.5x9/nes.cfg",
+    "controls": 13
+  },
+  "snes": {
+    "source": "clean-outline/19.5x9/snes.cfg",
+    "controls": 17
+  },
+  "snes_faust": {
+    "source": "clean-outline/19.5x9/snes.cfg",
+    "controls": 17
+  },
+  "gb": {
+    "source": "clean-outline/19.5x9/gb_gbc.cfg",
+    "controls": 13
+  },
+  "gba": {
+    "source": "clean-outline/19.5x9/gba.cfg",
+    "controls": 15
+  },
+  "md": {
+    "source": "clean-outline/19.5x9/genesis.cfg",
+    "controls": 17
+  },
+  "sms": {
+    "source": "clean-outline/19.5x9/sms_gg.cfg",
+    "controls": 13
+  },
+  "gg": {
+    "source": "clean-outline/19.5x9/sms_gg.cfg",
+    "controls": 13
+  },
+  "pce": {
+    "source": "clean-outline/19.5x9/pce.cfg",
+    "controls": 13
+  },
+  "pce_fast": {
+    "source": "clean-outline/19.5x9/pce.cfg",
+    "controls": 13
+  },
+  "psx": {
+    "source": "clean-outline/19.5x9/ps1.cfg",
+    "controls": 25
+  },
+  "ss": {
+    "source": "clean-outline/19.5x9/saturn.cfg",
+    "controls": 18
+  },
+  "pcfx": {
+    "source": "flat/pc-fx.cfg",
+    "controls": 16
+  },
+  "vb": {
+    "source": "flat/virtualboy.cfg",
+    "controls": 23
+  },
+  "lynx": {
+    "source": "flat/atari_lynx.cfg",
+    "controls": 15
+  },
+  "ngp": {
+    "source": "flat/neogeo_pocket.cfg",
+    "controls": 13
+  },
+  "wswan": {
+    "source": "flat/wonderswan.cfg",
+    "controls": 46
+  }
+}

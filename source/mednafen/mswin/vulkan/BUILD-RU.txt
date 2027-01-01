@@ -1,0 +1,77 @@
+Сборка Mednafen 1.32.1 с Vulkan для Windows x64
+
+1. Распакуйте исходники в каталог на NTFS, например C:\medbuild\mednafen.
+   Для сборки используйте короткий путь без пробелов. Сохраните даты файлов:
+   configure и Makefile.in уже сгенерированы. Обновите MSYS2 по инструкции
+   на https://www.msys2.org/ и в терминале MSYS2 MINGW64 выполните:
+
+   pacman -S --needed make mingw-w64-x86_64-{gcc,binutils,pkgconf,flac,libiconv,zlib,vulkan-headers}
+
+2. Скачайте SDL2-devel-2.32.10-mingw.tar.gz со страницы
+   https://github.com/libsdl-org/SDL/releases/tag/release-2.32.10
+   и положите в C:\medbuild. SHA-256 архива, использованного при сборке:
+   83a5d74012311edc3c0d40ea6faecbe57ad692aa033fa5dc273cc937e3938ff2
+
+   cd /c/medbuild
+   sha256sum SDL2-devel-2.32.10-mingw.tar.gz
+   tar -xzf SDL2-devel-2.32.10-mingw.tar.gz
+   bash mednafen/mswin/vulkan/build.sh SDL2-2.32.10 build64 Mednafen-Vulkan
+
+   build64 и Mednafen-Vulkan должны быть новыми каталогами. Число параллельных
+   задач задаётся переменной JOBS (по умолчанию 4). Скрипт запускает configure
+   с --enable-vulkan, собирает эмулятор и вызывает package.sh. При отсутствии
+   include/mednafen скрипт configure создаёт в build64\include ссылку NTFS
+   на каталог src. До завершения работы со сборкой не перемещайте исходники.
+
+3. В том же терминале можно проверить Vulkan-драйвер без игр и BIOS:
+
+   PATH="$PWD/Mednafen-Vulkan:$PATH" make -C build64/src/drivers check-vulkan
+
+   Тесту требуется графический сеанс и драйвер видеокарты с поддержкой Vulkan.
+   При успехе появляется строка «Vulkan blitter tests passed.». Тест проверяет
+   форматы пикселей, масштабирование, шейдеры, поля, поворот, наложение OSD,
+   изменение размеров окна и логику повторных попыток восстановления.
+
+4. Запускайте Mednafen-Vulkan\Vulkan.exe. В папке лежит README-RU.txt с описанием
+    настроек, путей к BIOS и управления. Скрипт не копирует BIOS и игры.
+
+5. Проверка сетевой игры (необязательно). Нужны Windows, Python 3.10 или новее,
+   доступ к серверу Mednafen и распакованная официальная версия 1.32.1 в своей
+   папке со штатными DLL. Для сравнения с x64 используйте архив:
+   https://mednafen.github.io/releases/files/mednafen-1.32.1-win64.zip
+   SHA-256: 3b680ce6b50a17bcbb2ac611e38962ee469e399b412cc435ffacd6e7f6fb1982
+
+   Пример из PowerShell в C:\medbuild (укажите свои пути к ROM и BIOS):
+
+   python -B .\mednafen\mswin\vulkan\check-netplay.py `
+     --stock .\official64\mednafen.exe `
+     --vulkan .\Mednafen-Vulkan\mednafen-vulkan.exe `
+     --server gs.emu-land.net --port 4046 `
+     --firmware .\Mednafen-Vulkan\firmware --module nes --game 'D:\Games\game.nes'
+
+   Скрипт проверяет SHA-256 официального EXE и DLL, создаёт раздельные временные
+   папки MEDNAFEN_HOME и случайный общий ключ. Он открывает два настоящих окна
+   эмулятора, отправляет команды через T и нажимает клавиши только в этих окнах.
+   Не закрывайте окна и не вводите команды во время проверки. Используется
+   реальный сервер: выбирайте доверенный сервер и свои копии игр. Нужна папка
+   firmware, даже если она пуста. Зависимости Python устанавливать не требуется.
+
+   При каждом порядке входа проверяются общий ввод, передача управления,
+   независимые сохранения, общие загрузки, сброс, включение питания и повторный
+   вход. Проверка читает записи .mcm и состояния из временных папок, затем
+   удаляет их. Успешный результат: «Netplay state and input checks passed.»
+   Список поддерживаемых ключей --module смотрите через --help. Для SNES
+   проверка с состояниями предназначена для snes_faust. Ядро ss есть только
+   в варианте win64 официальной сборки. Проверка рассчитана на игры с обычными
+   цифровыми контроллерами; для apple2 требуются два контроллера Atari.
+
+Встроенный SPIR-V уже находится в src/drivers/vulkan_shaders.inc. Если вы меняли
+vulkan.vert или vulkan.frag, перед сборкой выполните из C:\medbuild в MINGW64:
+
+   pacman -S --needed mingw-w64-x86_64-{python,glslang,spirv-tools}
+   python mednafen/src/drivers/vulkan_shaders.py
+
+Проверенный набор: MSYS2 MINGW64, GCC 16.2.0, binutils 2.47, GNU Make 4.4.1,
+SDL 2.32.10, zlib 1.4, libiconv 1.19.1, FLAC 1.5.0, libogg 1.3.6,
+Vulkan-Headers 1.4.370.0. Загрузчик Vulkan предоставляет система. Для сборки
+из готовых исходников устанавливать Vulkan SDK не требуется.

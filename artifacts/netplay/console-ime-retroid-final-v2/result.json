@@ -1,0 +1,75 @@
+{
+  "started": "2027-01-01T13:01:52.196663+00:00",
+  "server": "gs.emu-land.net",
+  "port": 4046,
+  "module": "nes",
+  "game": "roms\\Mega Man (USA).nes",
+  "serial": "android16-device",
+  "display": 0,
+  "game_sha256": "58fb9ef0c14c2947332929b9330d56c38a78040fd388274c39efd84e8d5446c7",
+  "reference_sha256": "4ac5560a1f0f23de7e86cb8d3550ad06ec327242f7622852da09cafbf3a15bdf",
+  "orders": [
+    {
+      "order": "stock-first",
+      "started": "2027-01-01T13:01:52.787410+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 3598,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 1239,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T13:03:26.239911+00:00"
+    },
+    {
+      "order": "android-first",
+      "started": "2027-01-01T13:03:26.240500+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 3660,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 1257,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T13:05:00.498711+00:00"
+    }
+  ],
+  "passed": true,
+  "sound_enabled": true,
+  "sound_volume": 100,
+  "desktop_sound_volume": 0,
+  "exercise_menu": true,
+  "android_slang_preset": null,
+  "exercise_console_and_ime": true,
+  "abi": "arm64-v8a",
+  "model": "Retroid Pocket Duo",
+  "android_api": "36",
+  "installed_apk_sha256": "ce013a56c255c9feb189f28c64983ca0c3f475153ea56db302f2b647b0f9b552",
+  "finished": "2027-01-01T13:05:00.521460+00:00"
+}

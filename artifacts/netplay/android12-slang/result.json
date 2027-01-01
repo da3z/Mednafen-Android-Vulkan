@@ -1,0 +1,28 @@
+{
+  "serial": "android12-device",
+  "display": 0,
+  "server": "gs.emu-land.net",
+  "port": 4046,
+  "passed": true,
+  "tests": [
+    {
+      "case": "nes",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\android12-slang\\nes\\result.json",
+      "error": null
+    },
+    {
+      "case": "psx",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\android12-slang\\psx\\result.json",
+      "error": null
+    }
+  ],
+  "sound_enabled": true,
+  "sound_volume": 100,
+  "desktop_sound_volume": 0,
+  "exercise_menu": true,
+  "android_slang_preset": "/storage/emulated/0/Mednafen/shaders/crt/crt-guest-advanced.slangp"
+}

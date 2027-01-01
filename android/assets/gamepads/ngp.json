@@ -1,0 +1,183 @@
+{
+  "core": "ngp",
+  "source": "flat/neogeo_pocket.cfg",
+  "aspect": 1.7777778,
+  "style": "Flat",
+  "descriptors": [
+    {
+      "actions": [
+        "left"
+      ],
+      "x": 0.07188,
+      "y": 0.77778,
+      "shape": "radial",
+      "rx": 0.05364,
+      "ry": 0.08148,
+      "image": "9b20d825ab2c4675b7e5a3f3.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "right"
+      ],
+      "x": 0.19896,
+      "y": 0.77778,
+      "shape": "radial",
+      "rx": 0.05364,
+      "ry": 0.08148,
+      "image": "31ce2d8d09cfbe7c72ee477e.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "up"
+      ],
+      "x": 0.13542,
+      "y": 0.66481,
+      "shape": "radial",
+      "rx": 0.04583,
+      "ry": 0.09537,
+      "image": "755639c07bbc2d62442f450e.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "down"
+      ],
+      "x": 0.13542,
+      "y": 0.89074,
+      "shape": "radial",
+      "rx": 0.04583,
+      "ry": 0.09537,
+      "image": "912f2967ba4716ba5921369c.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "left",
+        "up"
+      ],
+      "x": 0.05313,
+      "y": 0.63148,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "right",
+        "up"
+      ],
+      "x": 0.21771,
+      "y": 0.63148,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "left",
+        "down"
+      ],
+      "x": 0.05313,
+      "y": 0.92407,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "right",
+        "down"
+      ],
+      "x": 0.21771,
+      "y": 0.92407,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "a"
+      ],
+      "x": 0.91667,
+      "y": 0.77778,
+      "shape": "radial",
+      "rx": 0.05,
+      "ry": 0.08889,
+      "image": "c114a2745e9e68751a9d5057.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "b"
+      ],
+      "x": 0.80833,
+      "y": 0.85185,
+      "shape": "radial",
+      "rx": 0.05,
+      "ry": 0.08889,
+      "image": "0ad0dd6d68528001bc741261.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "a",
+        "b"
+      ],
+      "x": 0.85833,
+      "y": 0.79555,
+      "shape": "radial",
+      "rx": 0.01667,
+      "ry": 0.02963,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "a",
+        "b"
+      ],
+      "x": 0.86667,
+      "y": 0.83408,
+      "shape": "radial",
+      "rx": 0.01667,
+      "ry": 0.02963,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "option"
+      ],
+      "x": 0.9375,
+      "y": 0.45185,
+      "shape": "radial",
+      "rx": 0.03958,
+      "ry": 0.07037,
+      "image": "75d95493b20d0b87b4a7b344.png",
+      "stick": false,
+      "glow": false
+    }
+  ]
+}

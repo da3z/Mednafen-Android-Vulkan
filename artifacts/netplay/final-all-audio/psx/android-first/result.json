@@ -1,0 +1,25 @@
+{
+  "order": "android-first",
+  "started": "2027-01-01T10:36:40.005660+00:00",
+  "connections": [
+    {
+      "attempt": 1,
+      "shared_input_records": 2025,
+      "manual_save_load": true,
+      "android_menu_open": true
+    },
+    {
+      "attempt": 2,
+      "shared_input_records": 894,
+      "manual_save_load": false,
+      "android_menu_open": true
+    }
+  ],
+  "audio": {
+    "android_enabled": true,
+    "android_volume": 100,
+    "desktop_volume": 0
+  },
+  "passed": true,
+  "finished": "2027-01-01T10:37:44.586372+00:00"
+}

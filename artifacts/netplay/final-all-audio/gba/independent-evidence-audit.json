@@ -1,0 +1,74 @@
+[
+  {
+    "order": "stock-first",
+    "phase": "connection-1",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\gba\\stock-first\\opengl\\independent-captures\\connection-1\\026-slot9.mc",
+      "artifacts\\netplay\\final-all-audio\\gba\\stock-first\\android\\independent-captures\\connection-1\\026-slot9.mc"
+    ],
+    "file_sha256": [
+      "0345db6175ff789bfce492f5d2417fcd9ce880b3b6174d0745855457cd344906",
+      "fb655c2d1b2e56a1c8123a87dc6c556d0ced309a29839b927c1d59341c746d94"
+    ],
+    "state_body_sha256": [
+      "1ccc4646df33f5bc3ae3c4ded4c3602a426694f164da5e1e8890dd6c0bcc9feb",
+      "1ccc4646df33f5bc3ae3c4ded4c3602a426694f164da5e1e8890dd6c0bcc9feb"
+    ],
+    "core_sha256": "cbc46f522e60493d29e0ed575cfd9eec126ad8d39542520be040189cb4979254",
+    "passed": true
+  },
+  {
+    "order": "stock-first",
+    "phase": "connection-2",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\gba\\stock-first\\opengl\\independent-captures\\connection-2\\026-slot9.mc",
+      "artifacts\\netplay\\final-all-audio\\gba\\stock-first\\android\\independent-captures\\connection-2\\026-slot9.mc"
+    ],
+    "file_sha256": [
+      "fafb0151c4cccd2f38daad26f6a35f9b7637a6d4c3088dc076ea9c536a42dba3",
+      "339b58b7080249dde9a29f99609d9fcf0a5e88f65a95cdbd8596dd48d58f1cce"
+    ],
+    "state_body_sha256": [
+      "8ae5204c5673ad4c3b4f12ca96bba13324f8ffd53798ae129280166b8166414e",
+      "8ae5204c5673ad4c3b4f12ca96bba13324f8ffd53798ae129280166b8166414e"
+    ],
+    "core_sha256": "8c48875b45988097c08d481f44fc47ca47aa59e33d840642ce0f392ee3a02629",
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "phase": "connection-1",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\gba\\android-first\\opengl\\independent-captures\\connection-1\\028-slot2.mc",
+      "artifacts\\netplay\\final-all-audio\\gba\\android-first\\android\\independent-captures\\connection-1\\028-slot2.mc"
+    ],
+    "file_sha256": [
+      "f5a40611e6ef23b0a7bee4c575e7a14a912686c3c9f11aea2d60c7b8982260f3",
+      "37be91a68caa7a6398ad7059a7bb42e7e7160cdd01e197f34b6dbb14339a70f4"
+    ],
+    "state_body_sha256": [
+      "eb3d3b0d153c68df5aa879e4032a79f6167583548dcec9afdfe66e5b3167f5b6",
+      "eb3d3b0d153c68df5aa879e4032a79f6167583548dcec9afdfe66e5b3167f5b6"
+    ],
+    "core_sha256": "a46a698c6c17493c7714fc4e71a09b102c777232d25051c18176b173df46164c",
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "phase": "connection-2",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\gba\\android-first\\opengl\\independent-captures\\connection-2\\043-slot8.mc",
+      "artifacts\\netplay\\final-all-audio\\gba\\android-first\\android\\independent-captures\\connection-2\\043-slot8.mc"
+    ],
+    "file_sha256": [
+      "7b140e916d5a1fcbf429177ddf23e992b0f9a873c2f9668b5b7b26c6f666e0d1",
+      "3daf71eb581be9b803c2ecf3a6eeaa4d6ffa3f45992b7b107d19e6aa92432e63"
+    ],
+    "state_body_sha256": [
+      "979f33e22af245582a9899760b7ab5502d6eb5824253da8882ee9200b3e227dc",
+      "979f33e22af245582a9899760b7ab5502d6eb5824253da8882ee9200b3e227dc"
+    ],
+    "core_sha256": "565cc56157071b544f461900b1373f0028c378988c6c171ff89f35c8d3047d3d",
+    "passed": true
+  }
+]

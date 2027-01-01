@@ -1,0 +1,74 @@
+[
+  {
+    "order": "stock-first",
+    "phase": "connection-1",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\sms\\stock-first\\opengl\\independent-captures\\connection-1\\001-slot2.mc",
+      "artifacts\\netplay\\final-all-audio\\sms\\stock-first\\android\\independent-captures\\connection-1\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "aaf2d6358fba2f129461dfafc80a1ee50205f02c9d4aecbc5d2bb5dc4e16f31a",
+      "6678d8156df0d986693d086c991c8861abcefde0cb05bfad56bad43d9fed5e05"
+    ],
+    "state_body_sha256": [
+      "1ef7c2f103f8af033a237f98048c1c8b2f81de67f7c534e59e0134efb8332970",
+      "1ef7c2f103f8af033a237f98048c1c8b2f81de67f7c534e59e0134efb8332970"
+    ],
+    "core_sha256": "1eb8e7e9ef2aa885ba542cf3d911d43707664776934746fd5de725fa06c50b4c",
+    "passed": true
+  },
+  {
+    "order": "stock-first",
+    "phase": "connection-2",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\sms\\stock-first\\opengl\\independent-captures\\connection-2\\002-slot3.mc",
+      "artifacts\\netplay\\final-all-audio\\sms\\stock-first\\android\\independent-captures\\connection-2\\002-slot3.mc"
+    ],
+    "file_sha256": [
+      "a6572bfbecda72a415d110ae423047d4d56d6796e0b382bbdd18923833de2192",
+      "6c44d970ddb573a19e86d951f1a02bc3692e7299fa12edb400c7d245c7a99f76"
+    ],
+    "state_body_sha256": [
+      "29ff606586594c49cee260363921e17021543c043f3b2d9aaf63e3affea40594",
+      "29ff606586594c49cee260363921e17021543c043f3b2d9aaf63e3affea40594"
+    ],
+    "core_sha256": "df0326237f3079e5bf16d10bf6a9c7981c9560ee28fa2718c96eeed006080cb1",
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "phase": "connection-1",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\sms\\android-first\\opengl\\independent-captures\\connection-1\\001-slot2.mc",
+      "artifacts\\netplay\\final-all-audio\\sms\\android-first\\android\\independent-captures\\connection-1\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "8c2d4499d5da2010e9268799bb42c6e082ec8c317574b559236160e2280ccc9a",
+      "c52dad0477b7accf8399314c2f68e2c4f6d303f206ef833b7ff82f35bcec18bb"
+    ],
+    "state_body_sha256": [
+      "43bb06163e3b8debb579c640b56833c8ec14cacb3ed770e7225747b21020266e",
+      "43bb06163e3b8debb579c640b56833c8ec14cacb3ed770e7225747b21020266e"
+    ],
+    "core_sha256": "af9c33d54f7ae23792ebeb0ba1d6500890280570fd03e7609c0cca4c480cc1aa",
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "phase": "connection-2",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\sms\\android-first\\opengl\\independent-captures\\connection-2\\002-slot3.mc",
+      "artifacts\\netplay\\final-all-audio\\sms\\android-first\\android\\independent-captures\\connection-2\\002-slot3.mc"
+    ],
+    "file_sha256": [
+      "a83e36b122ebda4c8f8468367b1f5d5eb9d89277157a0c528792f309ed158d2e",
+      "064183fab86d12972d45f145a9292214aa7242b72710dd2ada9590333e1c2ff6"
+    ],
+    "state_body_sha256": [
+      "99b2e3f795ce53d1bed9723c99805aa6e41e3d9e1a80638f6dfc70af58069ad7",
+      "99b2e3f795ce53d1bed9723c99805aa6e41e3d9e1a80638f6dfc70af58069ad7"
+    ],
+    "core_sha256": "5fd60cab063b147979f3fa6be7730a0e5c5242b52a7fe830d531ddf80b40caa7",
+    "passed": true
+  }
+]

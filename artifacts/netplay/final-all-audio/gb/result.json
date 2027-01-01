@@ -1,0 +1,73 @@
+{
+  "started": "2027-01-01T10:08:29.475728+00:00",
+  "server": "gs.emu-land.net",
+  "port": 4046,
+  "module": "gb",
+  "game": "roms\\Black Bass - Lure Fishing (USA, Europe).gbc",
+  "serial": "android16-device",
+  "display": 0,
+  "game_sha256": "4ad5ce27225972410284882a19a996cf891ce61485ec2ff12411ea93e22a6ebc",
+  "reference_sha256": "4ac5560a1f0f23de7e86cb8d3550ad06ec327242f7622852da09cafbf3a15bdf",
+  "orders": [
+    {
+      "order": "stock-first",
+      "started": "2027-01-01T10:08:30.059607+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 2409,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 509,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T10:09:30.668480+00:00"
+    },
+    {
+      "order": "android-first",
+      "started": "2027-01-01T10:09:30.669483+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 2473,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 523,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T10:10:32.143369+00:00"
+    }
+  ],
+  "passed": true,
+  "sound_enabled": true,
+  "sound_volume": 100,
+  "desktop_sound_volume": 0,
+  "exercise_menu": true,
+  "abi": "arm64-v8a",
+  "model": "Retroid Pocket Duo",
+  "android_api": "36",
+  "installed_apk_sha256": "8658d2760c4404bfc848af49ad83745897e939115b1cee8b5333484b38965ed6",
+  "finished": "2027-01-01T10:10:32.159903+00:00"
+}

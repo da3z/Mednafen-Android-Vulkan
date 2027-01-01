@@ -1,0 +1,74 @@
+{
+  "started": "2027-01-01T11:55:56.149782+00:00",
+  "server": "gs.emu-land.net",
+  "port": 4046,
+  "module": "nes",
+  "game": "roms\\Mega Man (USA).nes",
+  "serial": "android16-device",
+  "display": 0,
+  "game_sha256": "58fb9ef0c14c2947332929b9330d56c38a78040fd388274c39efd84e8d5446c7",
+  "reference_sha256": "4ac5560a1f0f23de7e86cb8d3550ad06ec327242f7622852da09cafbf3a15bdf",
+  "orders": [
+    {
+      "order": "stock-first",
+      "started": "2027-01-01T11:55:56.784486+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 2875,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 519,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T11:57:05.891931+00:00"
+    },
+    {
+      "order": "android-first",
+      "started": "2027-01-01T11:57:05.893437+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 2938,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 534,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T11:58:15.769268+00:00"
+    }
+  ],
+  "passed": true,
+  "sound_enabled": true,
+  "sound_volume": 100,
+  "desktop_sound_volume": 0,
+  "exercise_menu": true,
+  "android_slang_preset": "/storage/emulated/0/Mednafen/shaders/crt/crt-guest-advanced.slangp",
+  "abi": "arm64-v8a",
+  "model": "Retroid Pocket Duo",
+  "android_api": "36",
+  "installed_apk_sha256": "ddf4185d5b178b95f337ea24d41cb3acb776c18b961b27dc45ca58fd416a288a",
+  "finished": "2027-01-01T11:58:15.785133+00:00"
+}

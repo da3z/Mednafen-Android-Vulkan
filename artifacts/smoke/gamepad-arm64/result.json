@@ -1,0 +1,79 @@
+{
+  "started": "2027-01-01T14:13:18.463205",
+  "serial": "android16-device",
+  "tests": [
+    {
+      "case": "nes",
+      "module": "nes",
+      "game": "Mega Man (USA).nes",
+      "args": [
+        "-force_module",
+        "nes",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Mega Man (USA).nes"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-141318-nes",
+      "passed": true,
+      "started": "2027-01-01T14:13:20.230890",
+      "pid": "4773",
+      "save_state": {
+        "compressed_bytes": 9021,
+        "raw_bytes": 186359,
+        "sha256": "14638da5c51650f8b404d3e8f9e56ad355093f3dfe6537d677cbc1ff6ebf2e62"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T14:13:30.792866"
+    },
+    {
+      "case": "psx",
+      "module": "psx",
+      "game": "Disney's Donald Duck - Goin' Quackers (USA).cue",
+      "args": [
+        "-force_module",
+        "psx",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Disney's Donald Duck - Goin' Quackers (USA).cue"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-141318-psx",
+      "passed": true,
+      "started": "2027-01-01T14:13:30.793867",
+      "pid": "4967",
+      "save_state": {
+        "compressed_bytes": 377374,
+        "raw_bytes": 3982220,
+        "sha256": "8bb9edef795dfd0448dec26ebafc30375bd718dcc8573caf625b4d53e340f855"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T14:13:41.450477"
+    },
+    {
+      "case": "ss",
+      "module": "ss",
+      "game": "Bulk Slash (English v1.001).cue",
+      "args": [
+        "-force_module",
+        "ss",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Bulk Slash (English v1.001).cue"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-141318-ss",
+      "passed": false,
+      "started": "2027-01-01T14:13:41.451477",
+      "pid": "5185",
+      "error": "adb ('shell', '-T', \"am broadcast -a org.mednafen.vulkan.COMMAND -p org.mednafen.vulkan --es command 'key 62 1'\"):  * daemon still not running\r\nerror: cannot connect to daemon at tcp:5037: cannot connect to 127.0.0.1:5037: An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full. (10055)\r\n",
+      "traceback": "Traceback (most recent call last):\n  File \"scripts\\test-android-smoke.py\", line 203, in run_case\n    device.press(62)  # SDL_SCANCODE_F5, normal Mednafen state-save path.\n    ^^^^^^^^^^^^^^^^\n  File \"scripts\\test-android-smoke.py\", line 97, in press\n    self.send(f'key {scancode} 1')\n  File \"scripts\\test-android-smoke.py\", line 88, in send\n    result = self.shell('am', 'broadcast', '-a', self.options.package+'.COMMAND',\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"scripts\\test-android-smoke.py\", line 73, in shell\n    return self.adb('shell', '-T', shlex.join(str(arg) for arg in args), **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"scripts\\test-android-smoke.py\", line 68, in adb\n    raise RuntimeError(f'adb {args}: {result.stdout.decode(errors=\"replace\")} '\nRuntimeError: adb ('shell', '-T', \"am broadcast -a org.mednafen.vulkan.COMMAND -p org.mednafen.vulkan --es command 'key 62 1'\"):  * daemon still not running\r\nerror: cannot connect to daemon at tcp:5037: cannot connect to 127.0.0.1:5037: An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full. (10055)\r\n\n",
+      "finished": "2027-01-01T14:13:52.279617"
+    }
+  ],
+  "passed": false,
+  "fixtures_only": false,
+  "abi": "arm64-v8a",
+  "model": "Retroid Pocket Duo",
+  "android_api": "36",
+  "display": 0,
+  "installed_apk_sha256": "500310ff217ff3404e764e4e61a1657599ca7348e313ae877d31ce6c9ffda77a",
+  "finished": "2027-01-01T14:13:52.280617"
+}

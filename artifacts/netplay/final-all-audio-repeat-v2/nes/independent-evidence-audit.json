@@ -1,0 +1,74 @@
+[
+  {
+    "order": "stock-first",
+    "phase": "connection-1",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio-repeat-v2\\nes\\stock-first\\opengl\\independent-captures\\connection-1\\001-slot2.mc",
+      "artifacts\\netplay\\final-all-audio-repeat-v2\\nes\\stock-first\\android\\independent-captures\\connection-1\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "7bd337d97a4842b9c7d6a4477be7291af9b409eef617be8675cffd0d0843d0a2",
+      "c8fe0de6e8fa79c0dbb4b0c3fd1ed5ed3ea4a6923c799c333f6f42c817edc169"
+    ],
+    "state_body_sha256": [
+      "633738c010c56119578adeaa3591986a95a568b4407d98b3ce31ff7fedfb1e05",
+      "633738c010c56119578adeaa3591986a95a568b4407d98b3ce31ff7fedfb1e05"
+    ],
+    "core_sha256": "1f2ae7d2d261bcf372165c189bba12e9a5282b3ba8531bdff6ec87e0f5001999",
+    "passed": true
+  },
+  {
+    "order": "stock-first",
+    "phase": "connection-2",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio-repeat-v2\\nes\\stock-first\\opengl\\independent-captures\\connection-2\\001-slot2.mc",
+      "artifacts\\netplay\\final-all-audio-repeat-v2\\nes\\stock-first\\android\\independent-captures\\connection-2\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "912bd7edfd8749f6663f84916e607fb3752555ae9aeb6084192a7fadf31ef183",
+      "72a09edeb8d478d3bd268f01140668b55f7781d8041fef524966378c8cefa995"
+    ],
+    "state_body_sha256": [
+      "ffdd99c6fbc109da1b66ee92fddf95a39c0ac9d034b26697d04ec409ce1946cc",
+      "ffdd99c6fbc109da1b66ee92fddf95a39c0ac9d034b26697d04ec409ce1946cc"
+    ],
+    "core_sha256": "ab2bfcad914adbc058141b7656cb6cdd6893a69385661089e55955c9bba003cc",
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "phase": "connection-1",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio-repeat-v2\\nes\\android-first\\opengl\\independent-captures\\connection-1\\001-slot2.mc",
+      "artifacts\\netplay\\final-all-audio-repeat-v2\\nes\\android-first\\android\\independent-captures\\connection-1\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "1ee2304267cd2e6499b9ce0745121f7826bd3d13d3eca2ae1b5e134a9c871ff1",
+      "0601def5df5bfaec674875ef0e84c7bdd90ca32e10971920c55cb98bd2113d7b"
+    ],
+    "state_body_sha256": [
+      "d2c2b21734e4f5446917fab111081d1bc66f96e72b7d1be98dd0cf6989d2332b",
+      "d2c2b21734e4f5446917fab111081d1bc66f96e72b7d1be98dd0cf6989d2332b"
+    ],
+    "core_sha256": "5ee3607a599e6af77657c65a9fd4ba2d6e85e134c0dfcb3e70ea5a7e080ddb95",
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "phase": "connection-2",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio-repeat-v2\\nes\\android-first\\opengl\\independent-captures\\connection-2\\002-slot3.mc",
+      "artifacts\\netplay\\final-all-audio-repeat-v2\\nes\\android-first\\android\\independent-captures\\connection-2\\002-slot3.mc"
+    ],
+    "file_sha256": [
+      "3930b4b489bede7be85c13e59acba52d71c86943b4db8f546f6105a8c99132f2",
+      "04ea98faea60e28f986241ea66b28404dd01eff811bc43d732c0bc535f642e08"
+    ],
+    "state_body_sha256": [
+      "2e5a976285bf4eabb7d540dd4600a3077e65557676379ff7b2a395952354d881",
+      "2e5a976285bf4eabb7d540dd4600a3077e65557676379ff7b2a395952354d881"
+    ],
+    "core_sha256": "d6122b171c2d8d4bf1cb8ccb04524183d873696599c962a86b5c1d43d6fa5bfa",
+    "passed": true
+  }
+]

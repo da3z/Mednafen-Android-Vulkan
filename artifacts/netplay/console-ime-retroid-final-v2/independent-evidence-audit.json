@@ -1,0 +1,74 @@
+[
+  {
+    "order": "stock-first",
+    "phase": "connection-1",
+    "paths": [
+      "artifacts\\netplay\\console-ime-retroid-final-v2\\stock-first\\opengl\\independent-captures\\connection-1\\001-slot2.mc",
+      "artifacts\\netplay\\console-ime-retroid-final-v2\\stock-first\\android\\independent-captures\\connection-1\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "5d6053255110546a0d3b70643932390dc63cc14066cd322ffa225478efb99846",
+      "315dac4dd332890c2f666395295ae7b7402789eb5a67ed1b1a4fa36c5e47733c"
+    ],
+    "state_body_sha256": [
+      "03b978a48edaa8ea16a3695cea7b18886f2cd269cef37aa7026f20a7c9131c05",
+      "03b978a48edaa8ea16a3695cea7b18886f2cd269cef37aa7026f20a7c9131c05"
+    ],
+    "core_sha256": "494f9329eede48d6cbcc0af14c6942f1bcb6fa6d4bda27b27ec2d185b4bf1655",
+    "passed": true
+  },
+  {
+    "order": "stock-first",
+    "phase": "connection-2",
+    "paths": [
+      "artifacts\\netplay\\console-ime-retroid-final-v2\\stock-first\\opengl\\independent-captures\\connection-2\\001-slot2.mc",
+      "artifacts\\netplay\\console-ime-retroid-final-v2\\stock-first\\android\\independent-captures\\connection-2\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "3478f560732fe01f890d9a1533e300280f329c20fd6aff8256b126e12fb7658e",
+      "de4807344f1fad30d7fda38fe439bf00bc9742fc9e9cae8263a75ced3307a71f"
+    ],
+    "state_body_sha256": [
+      "afafae5026658018a50dbe3f58efd81e8bdd9ef3d7b4acdf81f5aa27cb16065f",
+      "afafae5026658018a50dbe3f58efd81e8bdd9ef3d7b4acdf81f5aa27cb16065f"
+    ],
+    "core_sha256": "73d64d9c0d9a712932d852338f21b04dccc70d3584226b87d3dfd810ccaf2d97",
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "phase": "connection-1",
+    "paths": [
+      "artifacts\\netplay\\console-ime-retroid-final-v2\\android-first\\opengl\\independent-captures\\connection-1\\002-slot3.mc",
+      "artifacts\\netplay\\console-ime-retroid-final-v2\\android-first\\android\\independent-captures\\connection-1\\002-slot3.mc"
+    ],
+    "file_sha256": [
+      "ff8244d20beb90a524f2f6fd4cd33e64255601750b22e64957ca8fd2cfb3d83a",
+      "84afb86b0c0519b95a049ad202130693384a32d5e96899035193d14c812b9670"
+    ],
+    "state_body_sha256": [
+      "f9bd19e7f85e81b58e30f2b0e5ac865a40da584ceb812a9aab3dd3063a082e6d",
+      "f9bd19e7f85e81b58e30f2b0e5ac865a40da584ceb812a9aab3dd3063a082e6d"
+    ],
+    "core_sha256": "c10c85b6e023649a98a1249f936d4e53a72f962165e0f212779bc402cb35c36b",
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "phase": "connection-2",
+    "paths": [
+      "artifacts\\netplay\\console-ime-retroid-final-v2\\android-first\\opengl\\independent-captures\\connection-2\\001-slot2.mc",
+      "artifacts\\netplay\\console-ime-retroid-final-v2\\android-first\\android\\independent-captures\\connection-2\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "905017759be84cb2763f09c7bf4f6b9afcb47d5f2699e8c8b64733f4a813d330",
+      "4d4b9a24d8727aa5c86faf72438532d4474fa7dc6d0eb5d9e707fd275f15393c"
+    ],
+    "state_body_sha256": [
+      "2451a85c83e15bf1364a3d6c6e7348619abbf4cf42bb4fbc722e7426c0548b80",
+      "2451a85c83e15bf1364a3d6c6e7348619abbf4cf42bb4fbc722e7426c0548b80"
+    ],
+    "core_sha256": "52d53ed9c409e5bd5b22a00c7bc5149a7ac492d878ee19b0566c7b9319fc92cf",
+    "passed": true
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "started": "2027-01-01T11:16:56.265629+00:00",
+  "server": "gs.emu-land.net",
+  "port": 4046,
+  "module": "nes",
+  "game": "roms\\Mega Man (USA).nes",
+  "serial": "android16-device",
+  "display": 0,
+  "game_sha256": "58fb9ef0c14c2947332929b9330d56c38a78040fd388274c39efd84e8d5446c7",
+  "reference_sha256": "4ac5560a1f0f23de7e86cb8d3550ad06ec327242f7622852da09cafbf3a15bdf",
+  "orders": [
+    {
+      "order": "stock-first",
+      "started": "2027-01-01T11:16:56.886131+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 2856,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 582,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T11:18:05.802041+00:00"
+    },
+    {
+      "order": "android-first",
+      "started": "2027-01-01T11:18:05.803376+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 2917,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 566,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T11:19:15.212618+00:00"
+    }
+  ],
+  "passed": true,
+  "sound_enabled": true,
+  "sound_volume": 100,
+  "desktop_sound_volume": 0,
+  "exercise_menu": true,
+  "abi": "arm64-v8a",
+  "model": "Retroid Pocket Duo",
+  "android_api": "36",
+  "installed_apk_sha256": "500310ff217ff3404e764e4e61a1657599ca7348e313ae877d31ce6c9ffda77a",
+  "finished": "2027-01-01T11:19:15.228938+00:00"
+}

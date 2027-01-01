@@ -1,0 +1,295 @@
+{
+  "apk_sha256": "220bb128a468a3f38b4b908966508413cc0e34452fc924aaee09d85745f1f2d1",
+  "runs": [
+    {
+      "report": "artifacts\\netplay\\20261231-162738-matrix\\ss\\result.json",
+      "passed": false,
+      "error": "Missing reset or power event",
+      "movies": [
+        {
+          "path": "artifacts\\netplay\\20261231-162738-matrix\\ss\\android-first\\android\\connection-1.mcm",
+          "sha256": "725fcb225cfac62823a97bca2ac9a4a39401d4bc1e7bfbce4b6170d2deb4ceee",
+          "input_frames": 12012,
+          "events": [],
+          "acknowledgements": []
+        },
+        {
+          "path": "artifacts\\netplay\\20261231-162738-matrix\\ss\\stock-first\\android\\connection-1.mcm",
+          "sha256": "8b687d69b8e83717b5d618ef033f583294246ad994e67d2e613f5ffc55eba87f",
+          "input_frames": 7924,
+          "events": [
+            {
+              "command": 1,
+              "frame": 7440
+            },
+            {
+              "command": 2,
+              "frame": 7612
+            }
+          ],
+          "acknowledgements": []
+        }
+      ]
+    },
+    {
+      "report": "artifacts\\netplay\\20261231-170708-matrix\\ss\\result.json",
+      "passed": false,
+      "error": "Missing reset or power event",
+      "movies": [
+        {
+          "path": "artifacts\\netplay\\20261231-170708-matrix\\ss\\android-first\\android\\connection-1.mcm",
+          "sha256": "e2445c9d1bd423006c488b90638f11d1f77bfa1daa5b1ce142cad6c26aacc51c",
+          "input_frames": 9292,
+          "events": [
+            {
+              "command": 1,
+              "frame": 9148
+            }
+          ],
+          "acknowledgements": []
+        },
+        {
+          "path": "artifacts\\netplay\\20261231-170708-matrix\\ss\\stock-first\\android\\connection-1.mcm",
+          "sha256": "92127f6613e16bdedb885c91fa667a554d006980aaf1f3944713cfd9622b5a5f",
+          "input_frames": 9098,
+          "events": [
+            {
+              "command": 1,
+              "frame": 8544
+            },
+            {
+              "command": 2,
+              "frame": 8822
+            }
+          ],
+          "acknowledgements": []
+        }
+      ]
+    },
+    {
+      "report": "artifacts\\netplay\\20270101-111925-ss\\result.json",
+      "passed": true,
+      "error": null,
+      "movies": [
+        {
+          "path": "artifacts\\netplay\\20270101-111925-ss\\android-first\\android\\connection-1.mcm",
+          "sha256": "591e81c10bc9823303512b26dc40b45499603e6bc2c946dc4d14c2bbf673e4da",
+          "input_frames": 4462,
+          "events": [
+            {
+              "command": 1,
+              "frame": 3550
+            },
+            {
+              "command": 2,
+              "frame": 3888
+            }
+          ],
+          "acknowledgements": [
+            {
+              "time": "2027-01-01T08:20:03.444869+00:00",
+              "commands": [
+                1
+              ],
+              "wait_seconds": 0.5929999999998472,
+              "movie_bytes": 21405023
+            },
+            {
+              "time": "2027-01-01T08:20:06.397577+00:00",
+              "commands": [
+                1,
+                2
+              ],
+              "wait_seconds": 0.6559999999999491,
+              "movie_bytes": 21413215
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "report": "artifacts\\netplay\\20270101-112045-ss\\result.json",
+      "passed": true,
+      "error": null,
+      "movies": [
+        {
+          "path": "artifacts\\netplay\\20270101-112045-ss\\android-first\\android\\connection-1.mcm",
+          "sha256": "93d4134d39b24c84ef6edf5f48d6c04dac5af4d667439acfa87b82636b7b8d28",
+          "input_frames": 11252,
+          "events": [
+            {
+              "command": 1,
+              "frame": 10388
+            },
+            {
+              "command": 2,
+              "frame": 10658
+            }
+          ],
+          "acknowledgements": [
+            {
+              "time": "2027-01-01T08:22:21.829396+00:00",
+              "commands": [
+                1,
+                2
+              ],
+              "wait_seconds": 0.8279999999995198,
+              "movie_bytes": 21593023
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "report": "artifacts\\netplay\\20270101-112336-matrix\\ss\\result.json",
+      "passed": true,
+      "error": null,
+      "movies": [
+        {
+          "path": "artifacts\\netplay\\20270101-112336-matrix\\ss\\android-first\\android\\connection-1.mcm",
+          "sha256": "1a912b009584a699ab1e92ffcf4adec4cb905606ba8d1f9a61816a6431aa463d",
+          "input_frames": 8238,
+          "events": [
+            {
+              "command": 1,
+              "frame": 7314
+            },
+            {
+              "command": 2,
+              "frame": 7648
+            }
+          ],
+          "acknowledgements": [
+            {
+              "time": "2027-01-01T08:27:23.721241+00:00",
+              "commands": [
+                1
+              ],
+              "wait_seconds": 0.5309999999999491,
+              "movie_bytes": 21503379
+            },
+            {
+              "time": "2027-01-01T08:27:26.786397+00:00",
+              "commands": [
+                1,
+                2
+              ],
+              "wait_seconds": 0.75,
+              "movie_bytes": 21511571
+            }
+          ]
+        },
+        {
+          "path": "artifacts\\netplay\\20270101-112336-matrix\\ss\\stock-first\\android\\connection-1.mcm",
+          "sha256": "cefe170e4cbabfb08905d56ada2f45a1d5f566eb59a8b3f9a902b1098eeccfea",
+          "input_frames": 8606,
+          "events": [
+            {
+              "command": 1,
+              "frame": 7716
+            },
+            {
+              "command": 2,
+              "frame": 8054
+            }
+          ],
+          "acknowledgements": [
+            {
+              "time": "2027-01-01T08:24:49.739885+00:00",
+              "commands": [
+                1
+              ],
+              "wait_seconds": 0.5780000000004293,
+              "movie_bytes": 21515915
+            },
+            {
+              "time": "2027-01-01T08:24:52.638254+00:00",
+              "commands": [
+                1,
+                2
+              ],
+              "wait_seconds": 0.5469999999995707,
+              "movie_bytes": 21524107
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "report": "artifacts\\netplay\\20270101-112751-matrix\\ss\\result.json",
+      "passed": true,
+      "error": null,
+      "movies": [
+        {
+          "path": "artifacts\\netplay\\20270101-112751-matrix\\ss\\android-first\\android\\connection-1.mcm",
+          "sha256": "f1b5e31fabbd0785a6d925e0d845a174d992e8b8db3c1493df6ba8a4ee19d456",
+          "input_frames": 10752,
+          "events": [
+            {
+              "command": 1,
+              "frame": 9832
+            },
+            {
+              "command": 2,
+              "frame": 10192
+            }
+          ],
+          "acknowledgements": [
+            {
+              "time": "2027-01-01T08:32:11.419121+00:00",
+              "commands": [
+                1
+              ],
+              "wait_seconds": 0.7659999999996217,
+              "movie_bytes": 21568239
+            },
+            {
+              "time": "2027-01-01T08:32:14.271144+00:00",
+              "commands": [
+                1,
+                2
+              ],
+              "wait_seconds": 0.5460000000002765,
+              "movie_bytes": 21580527
+            }
+          ]
+        },
+        {
+          "path": "artifacts\\netplay\\20270101-112751-matrix\\ss\\stock-first\\android\\connection-1.mcm",
+          "sha256": "8061421cf0a6d0cf372d4284d78ce4023aebbc1bfce6539ab3e3918f16298392",
+          "input_frames": 13336,
+          "events": [
+            {
+              "command": 1,
+              "frame": 12484
+            },
+            {
+              "command": 2,
+              "frame": 12788
+            }
+          ],
+          "acknowledgements": [
+            {
+              "time": "2027-01-01T08:29:43.426781+00:00",
+              "commands": [
+                1
+              ],
+              "wait_seconds": 0.2820000000001528,
+              "movie_bytes": 21638951
+            },
+            {
+              "time": "2027-01-01T08:29:46.271492+00:00",
+              "commands": [
+                1,
+                2
+              ],
+              "wait_seconds": 0.5460000000002765,
+              "movie_bytes": 21647143
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "interpretation": "Movie events prove execution, ADB success only proves event enqueue. Historical failures lack runtime queue telemetry; their exact internal scheduling cannot be recovered."
+}

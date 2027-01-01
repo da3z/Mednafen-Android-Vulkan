@@ -1,0 +1,74 @@
+[
+  {
+    "order": "stock-first",
+    "phase": "connection-1",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\psx\\stock-first\\opengl\\independent-captures\\connection-1\\002-slot3.mc",
+      "artifacts\\netplay\\final-all-audio\\psx\\stock-first\\android\\independent-captures\\connection-1\\002-slot3.mc"
+    ],
+    "file_sha256": [
+      "2242a7295319c223ed04d8e397d8a3d7346eb7a36b0577c39457cf282f5bfe6d",
+      "f1766a3e45726a82c70ec7ac4c893e48f740657f49fda6455975dd652e5b8a03"
+    ],
+    "state_body_sha256": [
+      "5336b017a1af9eafd4cf67a4531a063703717c3160bb284b3ab1bf9c453a0fd1",
+      "5336b017a1af9eafd4cf67a4531a063703717c3160bb284b3ab1bf9c453a0fd1"
+    ],
+    "core_sha256": "c57f8d5ffeab5e7f552a2dc3c657cc6db4962ca57c85c5646a342a0598712bb8",
+    "passed": true
+  },
+  {
+    "order": "stock-first",
+    "phase": "connection-2",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\psx\\stock-first\\opengl\\independent-captures\\connection-2\\003-slot4.mc",
+      "artifacts\\netplay\\final-all-audio\\psx\\stock-first\\android\\independent-captures\\connection-2\\003-slot4.mc"
+    ],
+    "file_sha256": [
+      "79e2064c75c33b8819ad571adcbfe4fe3aef7658b9ed6b67ea45a8a8f78b16be",
+      "659a1386c29fc3882abc2debaae6250a83553475d2196299cf6adf72ee557c45"
+    ],
+    "state_body_sha256": [
+      "526d34212d6b3b30853ea8ca48fb61f2bcfcfac444c4a89197858e8b71e1cb58",
+      "526d34212d6b3b30853ea8ca48fb61f2bcfcfac444c4a89197858e8b71e1cb58"
+    ],
+    "core_sha256": "58d2a2afcfb0a9e26171cd9827c86776c6fe87383e14f6797875169d7468af41",
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "phase": "connection-1",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\psx\\android-first\\opengl\\independent-captures\\connection-1\\001-slot2.mc",
+      "artifacts\\netplay\\final-all-audio\\psx\\android-first\\android\\independent-captures\\connection-1\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "1f0c0c6eb387b8b4795276b92def80cc668cd75f9b8a8e89e3bf3e38d0ea3ec2",
+      "0eb2acebafcee3a6c00001afb5841505146e13b03a30f33751d7525389f108d9"
+    ],
+    "state_body_sha256": [
+      "2e92519d2748afe064fce12dccef6c0c1511b2558cc424a5966903d69a30d752",
+      "2e92519d2748afe064fce12dccef6c0c1511b2558cc424a5966903d69a30d752"
+    ],
+    "core_sha256": "4f2b5068b4fc0ad1fae6dd9518f99421238c0b944a094f3d466864713aab43f5",
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "phase": "connection-2",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\psx\\android-first\\opengl\\independent-captures\\connection-2\\006-slot7.mc",
+      "artifacts\\netplay\\final-all-audio\\psx\\android-first\\android\\independent-captures\\connection-2\\006-slot7.mc"
+    ],
+    "file_sha256": [
+      "2e1ed6a4996c2567af1196adeb2fbf799a945d386613838d27e110ca3019252d",
+      "ff6ff41e9e092580c0fb03aa6bac19ef28a915aa2bef6e4e03d442c2c1f9b00f"
+    ],
+    "state_body_sha256": [
+      "ceedfe1ea693e32b79927594a6d458e66a6cf3075d421fa4197202fcb9374db9",
+      "ceedfe1ea693e32b79927594a6d458e66a6cf3075d421fa4197202fcb9374db9"
+    ],
+    "core_sha256": "13b8b38e9d9d2569fb37be7bb3f1b8e8383da4448580f03f37d739541a261dac",
+    "passed": true
+  }
+]

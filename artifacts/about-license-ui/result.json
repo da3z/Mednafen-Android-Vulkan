@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "apk_sha256": "ce013a56c255c9feb189f28c64983ca0c3f475153ea56db302f2b647b0f9b552",
+  "android_api": "36",
+  "device_class": "Retroid Pocket Duo ARM64",
+  "display": 0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "installed_and_launched": true,
+  "verification_method": "Visual review of screenshots captured through ADB on the upper display, plus source and APK resource checks.",
+  "checked": [
+    "English game list and settings",
+    "English appearance and launch dialog",
+    "English in-game menu after NES launch with Vulkan",
+    "English About and upstream links",
+    "Offline Mednafen GPLv2, Mednaffe GPLv3, CC-BY-4.0 and overlay attribution text",
+    "GPT 6.3 Astra and GPT 6.1 Sol attribution",
+    "Original Mednafen launcher icon resources"
+  ],
+  "scope": "Frontend and local NES launch; no new netplay session.",
+  "native_libraries_unchanged": true
+}

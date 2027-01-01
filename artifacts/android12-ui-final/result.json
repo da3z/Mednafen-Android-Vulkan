@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "serial": "android12-device",
+  "checks": [
+    {
+      "name": "NES overlay defaults off",
+      "passed": true
+    },
+    {
+      "name": "Back menu keeps SDL resumed",
+      "passed": true
+    },
+    {
+      "name": "Opacity slider responds to touch",
+      "passed": true
+    },
+    {
+      "name": "Overlay enabled from menu",
+      "passed": true
+    },
+    {
+      "name": "Visible overlay landscape 2400x1080",
+      "passed": true
+    },
+    {
+      "name": "Touch reaches emulated NES port",
+      "passed": true
+    },
+    {
+      "name": "Touch releases without stuck button",
+      "passed": true
+    },
+    {
+      "name": "Overlay settings survive process restart",
+      "passed": true
+    },
+    {
+      "name": "PSX overlay preferences are independent",
+      "passed": true
+    },
+    {
+      "name": "Frontend renders on Android 12",
+      "passed": true
+    },
+    {
+      "name": "No application crash recorded",
+      "passed": true
+    }
+  ],
+  "overlay_size": [
+    2400,
+    1080
+  ]
+}

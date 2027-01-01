@@ -1,0 +1,337 @@
+{
+  "core": "psx",
+  "source": "clean-outline/19.5x9/ps1.cfg",
+  "aspect": 2.16667,
+  "style": "Clean Outline",
+  "descriptors": [
+    {
+      "actions": [
+        "nul"
+      ],
+      "x": 0.10154,
+      "y": 0.78,
+      "shape": "rect",
+      "rx": 0.06923,
+      "ry": 0.15,
+      "image": "98da49d47652dc90cb8554cb.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "up"
+      ],
+      "x": 0.10154,
+      "y": 0.69,
+      "shape": "rect",
+      "rx": 0.01938,
+      "ry": 0.06,
+      "image": "7f42d651b7a9c375dbb167e8.png",
+      "stick": false,
+      "glow": true
+    },
+    {
+      "actions": [
+        "down"
+      ],
+      "x": 0.10154,
+      "y": 0.87,
+      "shape": "rect",
+      "rx": 0.01938,
+      "ry": 0.06,
+      "image": "7f42d651b7a9c375dbb167e8.png",
+      "stick": false,
+      "glow": true
+    },
+    {
+      "actions": [
+        "left"
+      ],
+      "x": 0.06,
+      "y": 0.78,
+      "shape": "rect",
+      "rx": 0.02769,
+      "ry": 0.042,
+      "image": "7f42d651b7a9c375dbb167e8.png",
+      "stick": false,
+      "glow": true
+    },
+    {
+      "actions": [
+        "right"
+      ],
+      "x": 0.14308,
+      "y": 0.78,
+      "shape": "rect",
+      "rx": 0.02769,
+      "ry": 0.042,
+      "image": "7f42d651b7a9c375dbb167e8.png",
+      "stick": false,
+      "glow": true
+    },
+    {
+      "actions": [
+        "left",
+        "up"
+      ],
+      "x": 0.06,
+      "y": 0.69,
+      "shape": "rect",
+      "rx": 0.01108,
+      "ry": 0.024,
+      "image": "7f42d651b7a9c375dbb167e8.png",
+      "stick": false,
+      "glow": true
+    },
+    {
+      "actions": [
+        "right",
+        "up"
+      ],
+      "x": 0.14308,
+      "y": 0.69,
+      "shape": "rect",
+      "rx": 0.01108,
+      "ry": 0.024,
+      "image": "7f42d651b7a9c375dbb167e8.png",
+      "stick": false,
+      "glow": true
+    },
+    {
+      "actions": [
+        "left",
+        "down"
+      ],
+      "x": 0.06,
+      "y": 0.87,
+      "shape": "rect",
+      "rx": 0.01108,
+      "ry": 0.024,
+      "image": "7f42d651b7a9c375dbb167e8.png",
+      "stick": false,
+      "glow": true
+    },
+    {
+      "actions": [
+        "right",
+        "down"
+      ],
+      "x": 0.14308,
+      "y": 0.87,
+      "shape": "rect",
+      "rx": 0.01108,
+      "ry": 0.024,
+      "image": "7f42d651b7a9c375dbb167e8.png",
+      "stick": false,
+      "glow": true
+    },
+    {
+      "actions": [
+        "nul"
+      ],
+      "x": 0.25154,
+      "y": 0.78,
+      "shape": "rect",
+      "rx": 0.06923,
+      "ry": 0.15,
+      "image": "1b1f2496d60f93f7860c0a5b.png",
+      "stick": true,
+      "glow": false
+    },
+    {
+      "actions": [
+        "analog_left"
+      ],
+      "x": 0.25154,
+      "y": 0.78,
+      "shape": "radial",
+      "rx": 0.06923,
+      "ry": 0.15,
+      "image": "a83b122dc02dfee6aa1ed555.png",
+      "stick": true,
+      "glow": false
+    },
+    {
+      "actions": [
+        "l1"
+      ],
+      "x": 0.07662,
+      "y": 0.565,
+      "shape": "rect",
+      "rx": 0.04431,
+      "ry": 0.04,
+      "image": "dad4f440c9bc697d1a145444.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "l2"
+      ],
+      "x": 0.07662,
+      "y": 0.46,
+      "shape": "rect",
+      "rx": 0.04431,
+      "ry": 0.04,
+      "image": "4dd10f8687b473ae945579a1.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "l3"
+      ],
+      "x": 0.17677,
+      "y": 0.46,
+      "shape": "rect",
+      "rx": 0.04431,
+      "ry": 0.04,
+      "image": "957cf3b3dd8007b6ba50b7c4.png",
+      "stick": true,
+      "glow": false
+    },
+    {
+      "actions": [
+        "triangle"
+      ],
+      "x": 0.87654,
+      "y": 0.6025,
+      "shape": "radial",
+      "rx": 0.03115,
+      "ry": 0.0675,
+      "image": "c5c441b9bd6aa1ee489ba5c5.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "circle"
+      ],
+      "x": 0.93654,
+      "y": 0.7325,
+      "shape": "radial",
+      "rx": 0.03115,
+      "ry": 0.0675,
+      "image": "1e4236f51d22f4e4dbfc2217.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "cross"
+      ],
+      "x": 0.87654,
+      "y": 0.8625,
+      "shape": "radial",
+      "rx": 0.03115,
+      "ry": 0.0675,
+      "image": "26fb2d72d680cba1cff0d363.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "square"
+      ],
+      "x": 0.81654,
+      "y": 0.7325,
+      "shape": "radial",
+      "rx": 0.03115,
+      "ry": 0.0675,
+      "image": "ace25074d105c1c938915f82.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "nul"
+      ],
+      "x": 0.70462,
+      "y": 0.7325,
+      "shape": "rect",
+      "rx": 0.06923,
+      "ry": 0.15,
+      "image": "1b1f2496d60f93f7860c0a5b.png",
+      "stick": true,
+      "glow": false
+    },
+    {
+      "actions": [
+        "analog_right"
+      ],
+      "x": 0.70462,
+      "y": 0.7325,
+      "shape": "radial",
+      "rx": 0.06923,
+      "ry": 0.15,
+      "image": "a83b122dc02dfee6aa1ed555.png",
+      "stick": true,
+      "glow": false
+    },
+    {
+      "actions": [
+        "r1"
+      ],
+      "x": 0.92338,
+      "y": 0.47,
+      "shape": "rect",
+      "rx": 0.04431,
+      "ry": 0.04,
+      "image": "f798a74e69d2604def43a475.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "start"
+      ],
+      "x": 0.92338,
+      "y": 0.365,
+      "shape": "rect",
+      "rx": 0.04431,
+      "ry": 0.04,
+      "image": "5639968f17fe6c24209e06f2.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "select"
+      ],
+      "x": 0.82323,
+      "y": 0.365,
+      "shape": "rect",
+      "rx": 0.04431,
+      "ry": 0.04,
+      "image": "3df791febd1833acf9c82aee.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "r2"
+      ],
+      "x": 0.92338,
+      "y": 0.26,
+      "shape": "rect",
+      "rx": 0.04431,
+      "ry": 0.04,
+      "image": "31ac8e8ba58cdb6df99eb670.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "r3"
+      ],
+      "x": 0.82323,
+      "y": 0.26,
+      "shape": "rect",
+      "rx": 0.04431,
+      "ry": 0.04,
+      "image": "a02a30aa0c59a8e103c16b3d.png",
+      "stick": true,
+      "glow": false
+    }
+  ]
+}

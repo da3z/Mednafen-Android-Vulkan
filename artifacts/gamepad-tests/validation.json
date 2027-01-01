@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "apk_sha256": "500310ff217ff3404e764e4e61a1657599ca7348e313ae877d31ce6c9ffda77a",
+  "serial": "android16-device",
+  "api": 36,
+  "abi": "arm64-v8a",
+  "display": 0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "ui_checks": 20,
+  "profile_count": 17,
+  "smoke_passed": [
+    "nes",
+    "psx",
+    "ss"
+  ],
+  "network_cases": [
+    "nes",
+    "psx"
+  ],
+  "network_sessions": 8,
+  "network_input_records": 12520,
+  "network_sound_enabled": true,
+  "network_menu_open": true,
+  "limitations": [
+    "Other cores were not network-retested for this APK.",
+    "Touch input was tested locally; network regressions used the existing keyboard input harness."
+  ],
+  "retries": {
+    "ui": "Test isolation fixed: clear only overlay preferences before checking defaults.",
+    "saturn": "Initial ADB host error 10055; separate repeat passed.",
+    "nes": "Initial Windows reference movie did not start; four-session repeat passed."
+  }
+}

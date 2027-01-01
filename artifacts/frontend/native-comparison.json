@@ -1,0 +1,8 @@
+{
+  "lib/arm64-v8a/libmain.so": "6561c953b345c46bb05daaa50f8a0f929e1181a22d6a179c1d70995e406f670d",
+  "lib/arm64-v8a/libSDL2.so": "38ca559082faa15380d2a4d92d57540b89f2511ebc6b07946805e4134e311db9",
+  "lib/arm64-v8a/libc++_shared.so": "f4e1e97c1943e60311e47e8b024d78f5b3b7229b3ccc65feb33af83d6025a670",
+  "lib/x86_64/libmain.so": "7471186ac1e9856a7bdcbc1c2a877243f2cf22e3756727fa8557a6e1e4f66686",
+  "lib/x86_64/libSDL2.so": "1ceb9b07e689e7bc53eeb938da267c2f2f1269d3c72870cebf2e729686efa88f",
+  "lib/x86_64/libc++_shared.so": "89082b8baa2de544a155be4f05fd1170e89d1a5bbd198f913cdffa7c2a31f44a"
+}

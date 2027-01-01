@@ -1,0 +1,18 @@
+{
+  "failed_run": "artifacts/netplay/retroid-arm64-final/gg/result.json",
+  "movie": "artifacts\\netplay\\retroid-arm64-final\\gg\\stock-first\\android\\mcm\\Mappy (Japan).a15c5219f766d516d1b8d9a09b9a2bb4.0.mcm",
+  "movie_sha256": "1c3ab6b3409b19a906ebc44a8bf2b64adb9852b877e4e30c6e2d4ead1e4ec28e",
+  "commands_after_close": [
+    1,
+    2
+  ],
+  "input_width": 1,
+  "file_stream_buffer_bytes": 4096,
+  "gg_movie_bytes_per_frame": 2,
+  "buffer_seconds_at_60fps": 34.13333333333333,
+  "previous_visibility_timeout_seconds": 30,
+  "new_visibility_timeout_seconds": 90,
+  "apk_changed": false,
+  "strict_closed_movie_validator_changed": false,
+  "failure_remains_fail": true
+}

@@ -1,0 +1,73 @@
+{
+  "started": "2027-01-01T10:31:19.503340+00:00",
+  "server": "gs.emu-land.net",
+  "port": 4046,
+  "module": "pce_fast",
+  "game": "roms\\Akumajou Dracula X - Chi no Rondo (Japan) (FABT, FACT).cue",
+  "serial": "android16-device",
+  "display": 0,
+  "game_sha256": "bac448a11c78a03408d72581661f288302f3ab20245eaca06baa0d6e45911a02",
+  "reference_sha256": "4ac5560a1f0f23de7e86cb8d3550ad06ec327242f7622852da09cafbf3a15bdf",
+  "orders": [
+    {
+      "order": "stock-first",
+      "started": "2027-01-01T10:31:21.616138+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 4208,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 2207,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T10:33:25.215315+00:00"
+    },
+    {
+      "order": "android-first",
+      "started": "2027-01-01T10:33:25.215315+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 5004,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 2171,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T10:35:38.513590+00:00"
+    }
+  ],
+  "passed": true,
+  "sound_enabled": true,
+  "sound_volume": 100,
+  "desktop_sound_volume": 0,
+  "exercise_menu": true,
+  "abi": "arm64-v8a",
+  "model": "Retroid Pocket Duo",
+  "android_api": "36",
+  "installed_apk_sha256": "8658d2760c4404bfc848af49ad83745897e939115b1cee8b5333484b38965ed6",
+  "finished": "2027-01-01T10:35:38.532745+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "serial": "android16-device",
+  "display": 0,
+  "server": "gs.emu-land.net",
+  "port": 4046,
+  "passed": false,
+  "tests": [
+    {
+      "case": "nes",
+      "returncode": 1,
+      "passed": false,
+      "report": "artifacts\\netplay\\final-all-audio-repeat\\nes\\result.json",
+      "error": "Controller routing not confirmed: swap"
+    }
+  ],
+  "sound_enabled": true,
+  "sound_volume": 100,
+  "desktop_sound_volume": 0,
+  "exercise_menu": true
+}
