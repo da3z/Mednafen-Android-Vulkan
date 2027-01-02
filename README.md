@@ -5,8 +5,6 @@
 
 An Android port of **Mednafen 1.32.1** with Vulkan rendering, a native frontend based on Mednaffe 0.9.3, and RetroArch Slang shader support.
 
-**Nintendo 64 now works through the integrated ParaLLEl-N64 core.** Gameplay, sound, on-screen controls, THPS2 career saving/loading and two-player netplay were tested on Retroid Pocket Duo running Android 16. N64 netplay requires the matching Windows Vulkan/N64 fork; official Mednafen 1.32.1 has no N64 core. Compatibility depends on the game and device; see the [N64 validation report](artifacts/n64-current-validation.json).
-
 The project aims to preserve netplay compatibility with **unmodified Mednafen 1.32.1 for Windows**. Vulkan is the default video driver. The game runs in landscape orientation with its aspect ratio preserved.
 
 This is an unofficial port. BIOS files, games, and ready-to-use shader packs are not included in the APK or source distribution.
