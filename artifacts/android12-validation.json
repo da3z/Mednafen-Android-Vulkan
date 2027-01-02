@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "apk_sha256": "ddf4185d5b178b95f337ea24d41cb3acb776c18b961b27dc45ca58fd416a288a",
+  "model": "M2102J20SG",
+  "serial": "android12-device",
+  "android": 12,
+  "api": 31,
+  "abi": "arm64-v8a",
+  "gpu": "Adreno 640",
+  "vulkan": "1.1.128",
+  "smoke_runs": 6,
+  "smoke_audio": [
+    {
+      "mode": "off",
+      "core": "nes",
+      "sdl_audio_initialized": true
+    },
+    {
+      "mode": "off",
+      "core": "psx",
+      "sdl_audio_initialized": true
+    },
+    {
+      "mode": "off",
+      "core": "ss",
+      "sdl_audio_initialized": true
+    },
+    {
+      "mode": "slang",
+      "core": "nes",
+      "sdl_audio_initialized": true
+    },
+    {
+      "mode": "slang",
+      "core": "psx",
+      "sdl_audio_initialized": true
+    },
+    {
+      "mode": "slang",
+      "core": "ss",
+      "sdl_audio_initialized": true
+    }
+  ],
+  "netplay_modules": [
+    "nes",
+    "psx"
+  ],
+  "server": "gs.emu-land.net:4046",
+  "netplay_connections": 8,
+  "shared_input_records": 12439,
+  "independent_state_matches": 8,
+  "ui_checks": 11,
+  "device_media_volume": {
+    "index": 38,
+    "maximum": 150
+  },
+  "report_paths": [
+    "smoke/android12-off/result.json",
+    "smoke/android12-slang/result.json",
+    "netplay/android12-slang/result.json",
+    "android12-ui-final/result.json"
+  ],
+  "limitations": [
+    "Android 13, 14 and 15 were not tested.",
+    "This Android 12 run covers NES, PSX and Saturn locally; NES and PSX over netplay.",
+    "Audio initialization and AudioFlinger diagnostics were checked; no acoustic recording was made."
+  ],
+  "harness_note": "Initial UI check queried dimensions of a GONE overlay (0x0); corrected to check after enabling. APK unchanged. Initial result retained in android12-ui."
+}

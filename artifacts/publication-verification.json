@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "public_text_files_scanned": 3676,
+  "remaining_sensitive_pattern_matches": {
+    "private_ip": 0,
+    "mac": 0,
+    "email": 0,
+    "secret": 0,
+    "user_home": 0,
+    "raw_serial_field": 0
+  },
+  "json_parsed": 1480,
+  "python_compiled": 34,
+  "english_ui_files_checked": 26,
+  "mednafen_original_copying_byte_identical": true,
+  "component_licenses_in_apk": true,
+  "apk_sha256": "ce013a56c255c9feb189f28c64983ca0c3f475153ea56db302f2b647b0f9b552",
+  "scope": "README files, test scripts and text reports. Public upstream author/license notices are preserved."
+}

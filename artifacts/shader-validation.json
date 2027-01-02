@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "apk_sha256": "ddf4185d5b178b95f337ea24d41cb3acb776c18b961b27dc45ca58fd416a288a",
+  "serial": "android16-device",
+  "api": 36,
+  "abi": "arm64-v8a",
+  "display": 0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "preset": "crt/crt-guest-advanced.slangp",
+  "preset_passes": 12,
+  "runtime_cases": [
+    "nes",
+    "psx",
+    "ss"
+  ],
+  "no_shader_regression": [
+    "nes",
+    "psx",
+    "ss"
+  ],
+  "network_cases": [
+    "nes",
+    "psx"
+  ],
+  "network_sessions": 8,
+  "network_input_records": 12421,
+  "network_sound_enabled": true,
+  "network_menu_open": true,
+  "stock_windows_sha256": "4ac5560a1f0f23de7e86cb8d3550ad06ec327242f7622852da09cafbf3a15bdf",
+  "ui_checks": 6,
+  "overlay_regression_checks": 20,
+  "evidence": {
+    "smoke/slang-arm64/result.json": true,
+    "smoke/slang-off-arm64/result.json": true,
+    "shader-ui/result.json": true,
+    "gamepad-tests/result.json": true
+  },
+  "limitations": [
+    "Other cores were not network-retested for this APK.",
+    "Other presets depend on device capabilities and have not been individually tested."
+  ],
+  "resolved_failure": "Initial APK used an absolute Windows DT_NEEDED path for librashader. Fixed IMPORTED_NO_SONAME; all reported tests use the corrected APK."
+}

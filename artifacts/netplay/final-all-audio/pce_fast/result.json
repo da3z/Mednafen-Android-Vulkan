@@ -1,0 +1,73 @@
+{
+  "started": "2027-01-01T10:25:45.064941+00:00",
+  "server": "gs.emu-land.net",
+  "port": 4046,
+  "module": "pce_fast",
+  "game": "roms\\Bomberman '93 (USA).pce",
+  "serial": "android16-device",
+  "display": 0,
+  "game_sha256": "678a097de779f3b24fc535e1de55448b754be6abe203a060e8f43c5c78899c8e",
+  "reference_sha256": "4ac5560a1f0f23de7e86cb8d3550ad06ec327242f7622852da09cafbf3a15bdf",
+  "orders": [
+    {
+      "order": "stock-first",
+      "started": "2027-01-01T10:25:45.665485+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 4195,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 2569,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T10:27:50.716069+00:00"
+    },
+    {
+      "order": "android-first",
+      "started": "2027-01-01T10:27:50.716570+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 2388,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 2443,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T10:29:22.840722+00:00"
+    }
+  ],
+  "passed": true,
+  "sound_enabled": true,
+  "sound_volume": 100,
+  "desktop_sound_volume": 0,
+  "exercise_menu": true,
+  "abi": "arm64-v8a",
+  "model": "Retroid Pocket Duo",
+  "android_api": "36",
+  "installed_apk_sha256": "8658d2760c4404bfc848af49ad83745897e939115b1cee8b5333484b38965ed6",
+  "finished": "2027-01-01T10:29:22.857245+00:00"
+}

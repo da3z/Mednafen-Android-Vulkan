@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "apk_sha256": "ddf4185d5b178b95f337ea24d41cb3acb776c18b961b27dc45ca58fd416a288a",
+  "checks": [
+    {
+      "name": "NES preset selected through file picker",
+      "passed": true
+    },
+    {
+      "name": "Preset persists after process restart",
+      "passed": true
+    },
+    {
+      "name": "Disable saves an empty preset",
+      "passed": true
+    },
+    {
+      "name": "Other core choices remain independent",
+      "passed": true
+    },
+    {
+      "name": "Shader selection/disable cannot write while emulator process is running",
+      "passed": true
+    },
+    {
+      "name": "Lock exercised with a real running Slang game",
+      "passed": true
+    }
+  ]
+}

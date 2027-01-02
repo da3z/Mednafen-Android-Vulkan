@@ -1,0 +1,155 @@
+{
+  "apk_sha256": "8b8865a868d2c5513ed416087a874bd1c5a557f9c7e7688cd2369cde7fd6dc3e",
+  "n64_cpu_policy": "All available performance cores (five on tested Retroid)",
+  "n64_overlay_passed": true,
+  "original_cores": {
+    "nes": {
+      "passed": true,
+      "build_note": "Tested before overlay and CPU policy changes"
+    },
+    "snes_faust": {
+      "passed": true,
+      "build_note": "Tested before overlay and CPU policy changes"
+    },
+    "gb": {
+      "passed": true,
+      "build_note": "Tested before overlay and CPU policy changes"
+    },
+    "gba": {
+      "passed": true,
+      "build_note": "Tested before overlay and CPU policy changes"
+    },
+    "md": {
+      "passed": true,
+      "build_note": "Tested before overlay and CPU policy changes"
+    },
+    "sms": {
+      "passed": true,
+      "build_note": "Tested before overlay and CPU policy changes"
+    },
+    "gg": {
+      "passed": true,
+      "build_note": "Tested before overlay and CPU policy changes"
+    },
+    "pce": {
+      "passed": true,
+      "build_note": "Tested before overlay and CPU policy changes"
+    },
+    "pce_fast": {
+      "passed": true,
+      "build_note": "Tested before overlay and CPU policy changes"
+    },
+    "pce_cd": {
+      "passed": true,
+      "build_note": "Tested before overlay and CPU policy changes"
+    },
+    "pce_fast_cd": {
+      "passed": true,
+      "build_note": "Current APK; both orders and reconnects, audio on, menu open"
+    },
+    "psx": {
+      "passed": true,
+      "build_note": "Tested before overlay and CPU policy changes"
+    },
+    "ss": {
+      "passed": true,
+      "build_note": "Tested before overlay and CPU policy changes"
+    }
+  },
+  "n64_netplay": {
+    "mk4_pc_host": {
+      "passed": true,
+      "shared_input_records": [
+        6193,
+        2643
+      ]
+    },
+    "mk4_android_host": {
+      "passed": true,
+      "shared_input_records": [
+        3666,
+        1877
+      ]
+    },
+    "thps2_protocol": {
+      "passed": true
+    }
+  },
+  "thps2_career_memory_pak": {
+    "save_successful": true,
+    "disk_file_bytes": 296960,
+    "load_after_game_power_cycle_successful": true
+  },
+  "thps2_two_player": {
+    "pc_host": {
+      "scores_on_both_peers": [
+        385,
+        220
+      ],
+      "independent_state_match": true,
+      "flip_tricks_exercised": true
+    },
+    "android_host": {
+      "scores_on_both_peers": [
+        225,
+        0
+      ],
+      "independent_state_match": true,
+      "flip_tricks_exercised": true
+    },
+    "recorded_input_audit": [
+      {
+        "role": "pc_host",
+        "recording": 2,
+        "shared_state_index": 1,
+        "matching_state_and_shared_inputs": true,
+        "shared_input_records": 8606
+      },
+      {
+        "role": "android_host",
+        "recording": 4,
+        "shared_state_index": 2,
+        "matching_state_and_shared_inputs": true,
+        "shared_input_records": 55116
+      }
+    ],
+    "recording_scope": "Input audit covers the synchronized interval after guest-entry state transfer for each host. Separately started recording 3 has no common initial state and is excluded. Screenshots were taken at different times; only score totals are compared visually."
+  },
+  "remaining": "No pending automated run. Original-core build scope is listed per core; twelve original cores were not rerun after the N64 overlay and CPU scheduling changes. State-slot UI was visually confirmed by the user; its accessibility-based auto-test could not run.",
+  "cpu_comparison": {
+    "method": "ABBA, four performance cores versus all five allowed performance cores",
+    "runs": [
+      {
+        "run": "four-1",
+        "approximate_vi_per_second": 59.139954072163775,
+        "lower_bound": 57.22721945725503,
+        "upper_bound": 61.184970627960055
+      },
+      {
+        "run": "all-1",
+        "approximate_vi_per_second": 59.10282758132133,
+        "lower_bound": 57.216471269802646,
+        "upper_bound": 61.11780607758295
+      },
+      {
+        "run": "all-2",
+        "approximate_vi_per_second": 59.126918307545104,
+        "lower_bound": 57.227165703453124,
+        "upper_bound": 61.15713282028525
+      },
+      {
+        "run": "four-2",
+        "approximate_vi_per_second": 59.09058720779237,
+        "lower_bound": 57.165040266717945,
+        "upper_bound": 61.150376184738604
+      }
+    ],
+    "conclusion": "No meaningful speed difference observed within hotkey timing uncertainty. All five performance cores retained as requested."
+  },
+  "latest_frontend_update": {
+    "apk_sha256": "609ca518ff3f8eb1a96be990290194c0fd6457a5bd1011f078d8dbbd9c93095e",
+    "independent_state_slots": true,
+    "native_libraries_unchanged": true,
+    "report": "independent-state-slots-validation.json"
+  }
+}

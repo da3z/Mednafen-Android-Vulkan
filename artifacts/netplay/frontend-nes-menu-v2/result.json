@@ -1,0 +1,20 @@
+{
+  "started": "2027-01-01T09:54:57.578869+00:00",
+  "server": "gs.emu-land.net",
+  "port": 4046,
+  "module": "nes",
+  "game": "roms\\Mega Man (USA).nes",
+  "serial": "android16-device",
+  "display": 0,
+  "game_sha256": "58fb9ef0c14c2947332929b9330d56c38a78040fd388274c39efd84e8d5446c7",
+  "reference_sha256": "4ac5560a1f0f23de7e86cb8d3550ad06ec327242f7622852da09cafbf3a15bdf",
+  "orders": [],
+  "passed": false,
+  "abi": "arm64-v8a",
+  "model": "Retroid Pocket Duo",
+  "android_api": "36",
+  "installed_apk_sha256": "74ddb98460cc8e52002b00f3d754644cfffb8d54c95553300fd7c4a603f43c8d",
+  "error": "ADB failed (4294967295): ['C:\\\\projectmedvulkanandroid\\\\tools\\\\android-sdk\\\\platform-tools\\\\adb.exe', '-s', 'android16-device', 'exec-out', \"run-as org.mednafen.vulkan cat '/data/user/0/org.mednafen.vulkan/files/netplay-tests/netplay/frontend-nes-menu-v2/stock-first/mcm/Mega Man (USA).4de82cfceadbf1a5e693b669b1221107.0.mcm'\"]\n* daemon not running; starting now at tcp:5037\r\ncould not read ok from ADB Server\r\n* failed to start daemon\r\nerror: cannot connect to daemon\r\n\n",
+  "traceback": "Traceback (most recent call last):\n  File \"scripts\\test-android-netplay.py\", line 684, in main\n    metadata['orders'].append(run_order(args, first))\n                              ^^^^^^^^^^^^^^^^^^^^^^\n  File \"scripts\\test-android-netplay.py\", line 593, in run_order\n    vk.wait_movie_commands([1])\n  File \"scripts\\test-android-netplay.py\", line 297, in wait_movie_commands\n    data = self.adb.read(self.movie_path)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"scripts\\test-android-netplay.py\", line 139, in read\n    return self.app('cat', path, check=check)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"scripts\\test-android-netplay.py\", line 111, in app\n    return self.run('exec-out', shlex.join(['run-as', self.package,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"scripts\\test-android-netplay.py\", line 102, in run\n    raise RuntimeError(f'ADB failed ({result.returncode}): {command}\\n'\nRuntimeError: ADB failed (4294967295): ['C:\\\\projectmedvulkanandroid\\\\tools\\\\android-sdk\\\\platform-tools\\\\adb.exe', '-s', 'android16-device', 'exec-out', \"run-as org.mednafen.vulkan cat '/data/user/0/org.mednafen.vulkan/files/netplay-tests/netplay/frontend-nes-menu-v2/stock-first/mcm/Mega Man (USA).4de82cfceadbf1a5e693b669b1221107.0.mcm'\"]\n* daemon not running; starting now at tcp:5037\r\ncould not read ok from ADB Server\r\n* failed to start daemon\r\nerror: cannot connect to daemon\r\n\n\n",
+  "finished": "2027-01-01T09:55:54.925097+00:00"
+}

@@ -1,0 +1,220 @@
+{
+  "core": "pcfx",
+  "source": "flat/pc-fx.cfg",
+  "aspect": 1.7777778,
+  "style": "Flat",
+  "descriptors": [
+    {
+      "actions": [
+        "left"
+      ],
+      "x": 0.07188,
+      "y": 0.77778,
+      "shape": "radial",
+      "rx": 0.05364,
+      "ry": 0.08148,
+      "image": "9b20d825ab2c4675b7e5a3f3.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "right"
+      ],
+      "x": 0.19896,
+      "y": 0.77778,
+      "shape": "radial",
+      "rx": 0.05364,
+      "ry": 0.08148,
+      "image": "31ce2d8d09cfbe7c72ee477e.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "up"
+      ],
+      "x": 0.13542,
+      "y": 0.66481,
+      "shape": "radial",
+      "rx": 0.04583,
+      "ry": 0.09537,
+      "image": "755639c07bbc2d62442f450e.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "down"
+      ],
+      "x": 0.13542,
+      "y": 0.89074,
+      "shape": "radial",
+      "rx": 0.04583,
+      "ry": 0.09537,
+      "image": "912f2967ba4716ba5921369c.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "left",
+        "up"
+      ],
+      "x": 0.05313,
+      "y": 0.63148,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "right",
+        "up"
+      ],
+      "x": 0.21771,
+      "y": 0.63148,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "left",
+        "down"
+      ],
+      "x": 0.05313,
+      "y": 0.92407,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "right",
+        "down"
+      ],
+      "x": 0.21771,
+      "y": 0.92407,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "iii"
+      ],
+      "x": 0.75,
+      "y": 0.89074,
+      "shape": "radial",
+      "rx": 0.05,
+      "ry": 0.08889,
+      "image": "f8e1dd6a8c496fdd8f57f394.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "ii"
+      ],
+      "x": 0.83958,
+      "y": 0.8,
+      "shape": "radial",
+      "rx": 0.05,
+      "ry": 0.08889,
+      "image": "0612a5d2ee0170a9e1b9a3e7.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "i"
+      ],
+      "x": 0.9375,
+      "y": 0.75,
+      "shape": "radial",
+      "rx": 0.05,
+      "ry": 0.08889,
+      "image": "2648995220fbbf0934dea2a3.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "iv"
+      ],
+      "x": 0.69792,
+      "y": 0.7,
+      "shape": "rect",
+      "rx": 0.05,
+      "ry": 0.08889,
+      "image": "154e82f0b6edbab54e8296a1.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "v"
+      ],
+      "x": 0.7875,
+      "y": 0.60926,
+      "shape": "radial",
+      "rx": 0.05,
+      "ry": 0.08889,
+      "image": "ebeddd1e8c2f3148b561f397.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "vi"
+      ],
+      "x": 0.88542,
+      "y": 0.55926,
+      "shape": "rect",
+      "rx": 0.05,
+      "ry": 0.08889,
+      "image": "138b32cf8764ec3a4a5c5c5d.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "run"
+      ],
+      "x": 0.93958,
+      "y": 0.35,
+      "shape": "rect",
+      "rx": 0.04583,
+      "ry": 0.03889,
+      "image": "5d15bd38cf29b32a711ef58f.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "select"
+      ],
+      "x": 0.0625,
+      "y": 0.45185,
+      "shape": "rect",
+      "rx": 0.04583,
+      "ry": 0.03889,
+      "image": "5d15bd38cf29b32a711ef58f.png",
+      "stick": false,
+      "glow": false
+    }
+  ]
+}

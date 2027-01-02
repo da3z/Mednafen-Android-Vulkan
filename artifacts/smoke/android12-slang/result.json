@@ -1,0 +1,86 @@
+{
+  "started": "2027-01-01T15:14:44.002516",
+  "serial": "android12-device",
+  "tests": [
+    {
+      "case": "nes",
+      "module": "nes",
+      "game": "Mega Man (USA).nes",
+      "args": [
+        "-force_module",
+        "nes",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Mega Man (USA).nes"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-151444-nes",
+      "passed": true,
+      "started": "2027-01-01T15:14:46.647482",
+      "pid": "23657",
+      "save_state": {
+        "compressed_bytes": 9027,
+        "raw_bytes": 186359,
+        "sha256": "6d8b6bd1ea5b38c694d49a252abfdb19a6e9f6def1573d310f8724347bb4c4b1"
+      },
+      "native_main_finished": true,
+      "slang_preset": "/storage/emulated/0/Mednafen/shaders/crt/crt-guest-advanced.slangp",
+      "finished": "2027-01-01T15:15:06.800082"
+    },
+    {
+      "case": "psx",
+      "module": "psx",
+      "game": "Disney's Donald Duck - Goin' Quackers (USA).cue",
+      "args": [
+        "-force_module",
+        "psx",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Disney's Donald Duck - Goin' Quackers (USA).cue"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-151444-psx",
+      "passed": true,
+      "started": "2027-01-01T15:15:06.802087",
+      "pid": "23916",
+      "save_state": {
+        "compressed_bytes": 160229,
+        "raw_bytes": 3982220,
+        "sha256": "87b5b7c7f3b414ae13ca98c37bd5e189c6ef082d2e3452541b348aa1f71827d6"
+      },
+      "native_main_finished": true,
+      "slang_preset": "/storage/emulated/0/Mednafen/shaders/crt/crt-guest-advanced.slangp",
+      "finished": "2027-01-01T15:15:26.023376"
+    },
+    {
+      "case": "ss",
+      "module": "ss",
+      "game": "Bulk Slash (English v1.001).cue",
+      "args": [
+        "-force_module",
+        "ss",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Bulk Slash (English v1.001).cue"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-151444-ss",
+      "passed": true,
+      "started": "2027-01-01T15:15:26.024883",
+      "pid": "24160",
+      "save_state": {
+        "compressed_bytes": 1322800,
+        "raw_bytes": 5489841,
+        "sha256": "a1b602bbba600edaff01b9a54a93ad09385f931dd4ae4ccac3230e0adfc2caad"
+      },
+      "native_main_finished": true,
+      "slang_preset": "/storage/emulated/0/Mednafen/shaders/crt/crt-guest-advanced.slangp",
+      "finished": "2027-01-01T15:15:45.807458"
+    }
+  ],
+  "passed": true,
+  "fixtures_only": false,
+  "abi": "arm64-v8a",
+  "model": "M2102J20SG",
+  "android_api": "31",
+  "display": 0,
+  "installed_apk_sha256": "ddf4185d5b178b95f337ea24d41cb3acb776c18b961b27dc45ca58fd416a288a",
+  "finished": "2027-01-01T15:15:45.810239"
+}

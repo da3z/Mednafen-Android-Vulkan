@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "serial": "android16-device",
+  "abi": "arm64-v8a",
+  "display": 0,
+  "cases": [
+    {
+      "case": "gb",
+      "report": "artifacts\\netplay\\retroid-arm64-final\\gb\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "c5c3c8523f5dfa54c582680754017ee96ecbb8057aa9d1764d28a5cb946f0ec0",
+        "movie-evidence-audit.json": "e412b96007e157368aa19a9ee20c8759531183aa6dd1fd22bc1a443380e16ea6"
+      }
+    },
+    {
+      "case": "gba",
+      "report": "artifacts\\netplay\\retroid-arm64-final\\gba\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "663f176f03937429f732086f4bac8b38c42fa9fc1c038008d901ecbbcd070d3d",
+        "movie-evidence-audit.json": "7eb43e73aab9375c28ca8e163e61a35d484416f8c12bd30b5c9966fbd0f61539"
+      }
+    },
+    {
+      "case": "gg",
+      "report": "artifacts\\netplay\\retroid-arm64-gg-repeat\\gg\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "02ae27eb7212e972476613d7ba7a3b56a3fcbea82f2d6b54e9f76c6a2714a7a8",
+        "movie-evidence-audit.json": "e576f96fa44ca66cc1bd418887b6c53f257f127c25a0add97da77f612486bb51"
+      }
+    },
+    {
+      "case": "md",
+      "report": "artifacts\\netplay\\retroid-arm64-final\\md\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "b05f20407964f0f02988f6dd9e3a456bebb7d248a83f052cb6ad0f23ed32d0e1",
+        "movie-evidence-audit.json": "00e0849f0c9b8d5492bef70345a2c85feba3e015723c49a4380004f190afe762"
+      }
+    },
+    {
+      "case": "nes",
+      "report": "artifacts\\netplay\\retroid-arm64-final\\nes\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "46d6660318e9da1607695c3174b0c0285d331c01e55106348566c71bc6f8ace8",
+        "movie-evidence-audit.json": "95219f704dd5e81ffc4c98d6e3a36f9a6fe3c354b75693bdc2647e269ce403f5"
+      }
+    },
+    {
+      "case": "pce",
+      "report": "artifacts\\netplay\\retroid-arm64-final\\pce\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "b2d6d598972f7520745d719cb374a6819c083862940797a91757e2173dc06e94",
+        "movie-evidence-audit.json": "cc1997d0a04047f388d99a7171e91d5b348a34d2b75a4402fda49b0356d0343d"
+      }
+    },
+    {
+      "case": "pce_cd",
+      "report": "artifacts\\netplay\\retroid-arm64-final\\pce_cd\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "aa44ef1077a41bd9801c74e6fd77682c8371eaa414b9e462e72af5050265c90d",
+        "movie-evidence-audit.json": "ec385f9fb3b4105ec733b059a230f00fa8d4ece7376cd5a1c61ad874089b8d63"
+      }
+    },
+    {
+      "case": "pce_fast",
+      "report": "artifacts\\netplay\\retroid-arm64-final\\pce_fast\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "eeb63da909a44ec6540aa565959a74398c6da4f4c80ed2bfe2a408ec354b322a",
+        "movie-evidence-audit.json": "fbf54e5164604b98159a03c46649b837f96ff30afacf295b2db3bf58ab758593"
+      }
+    },
+    {
+      "case": "pce_fast_cd",
+      "report": "artifacts\\netplay\\retroid-arm64-final\\pce_fast_cd\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "3a08d4e0eb99a60dd1e4eb906c4c8ea85818e1ac1e695639b21c384acd48a7e0",
+        "movie-evidence-audit.json": "11cd0df2b4c3f1a9c669ed2259c5adf398ae1f981a281e4eeae4d0b5746bf176"
+      }
+    },
+    {
+      "case": "psx",
+      "report": "artifacts\\netplay\\retroid-arm64-final\\psx\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "cd362c4b52eb1c61dd7121ae97701b3643dd601221605c5652642b80beab135f",
+        "movie-evidence-audit.json": "b6ae043e04dcae4adf6bb6b9b2a2bc9ffc2328546b13dab0eddcae598e4b4605"
+      }
+    },
+    {
+      "case": "sms",
+      "report": "artifacts\\netplay\\retroid-arm64-final\\sms\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "d04af1221035db9d4ad6024b6b2102555082af751c29bb1662de45417b43f96f",
+        "movie-evidence-audit.json": "5b8834c592677a596826158c4ed356a02d3b6bd6e6b835394d2133d197d77b1b"
+      }
+    },
+    {
+      "case": "snes_faust",
+      "report": "artifacts\\netplay\\retroid-arm64-final\\snes_faust\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "553297dd625ac4ed526ba25df65c0c882c98f33f52e0cade07d9a42f81a8af38",
+        "movie-evidence-audit.json": "982e7ace7b7f7181abbe210df13b2b1ef670d7dc151cf07b139130be8936625f"
+      }
+    },
+    {
+      "case": "ss",
+      "report": "artifacts\\netplay\\retroid-arm64-final\\ss\\result.json",
+      "sessions": 4,
+      "passed": true,
+      "audits": {
+        "independent-evidence-audit.json": "ad80ef357c426e2cd2cfc669dd25df8852fb9eeceb92466eab3b4d4b134a9196",
+        "movie-evidence-audit.json": "b6a744426842dd1d093ba72046b84b7a7c5cf0073074e82b4ee5209571123058"
+      }
+    }
+  ],
+  "sessions": 52,
+  "independent_state_pairs": 52,
+  "closed_movie_pairs": 52,
+  "shared_input_records": 131245,
+  "apk_sha256": "3b06b75ec834f43932febef290dec4d8c8a905a3db30a0d1577d4314721ecac4",
+  "original_matrix_preserved_with_gg_timeout": true
+}

@@ -1,0 +1,315 @@
+{
+  "core": "vb",
+  "source": "flat/virtualboy.cfg",
+  "aspect": 1.7777778,
+  "style": "Flat",
+  "descriptors": [
+    {
+      "actions": [
+        "left-l"
+      ],
+      "x": 0.07188,
+      "y": 0.77778,
+      "shape": "radial",
+      "rx": 0.05364,
+      "ry": 0.08148,
+      "image": "9b20d825ab2c4675b7e5a3f3.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "right-l"
+      ],
+      "x": 0.19896,
+      "y": 0.77778,
+      "shape": "radial",
+      "rx": 0.05364,
+      "ry": 0.08148,
+      "image": "31ce2d8d09cfbe7c72ee477e.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "up-l"
+      ],
+      "x": 0.13542,
+      "y": 0.66481,
+      "shape": "radial",
+      "rx": 0.04583,
+      "ry": 0.09537,
+      "image": "755639c07bbc2d62442f450e.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "down-l"
+      ],
+      "x": 0.13542,
+      "y": 0.89074,
+      "shape": "radial",
+      "rx": 0.04583,
+      "ry": 0.09537,
+      "image": "912f2967ba4716ba5921369c.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "left-l",
+        "up-l"
+      ],
+      "x": 0.05313,
+      "y": 0.63148,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "right-l",
+        "up-l"
+      ],
+      "x": 0.21771,
+      "y": 0.63148,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "left-l",
+        "down-l"
+      ],
+      "x": 0.05313,
+      "y": 0.92407,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "right-l",
+        "down-l"
+      ],
+      "x": 0.21771,
+      "y": 0.92407,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "left-r"
+      ],
+      "x": 0.80104,
+      "y": 0.47222,
+      "shape": "radial",
+      "rx": 0.05364,
+      "ry": 0.08148,
+      "image": "9b20d825ab2c4675b7e5a3f3.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "right-r"
+      ],
+      "x": 0.928125,
+      "y": 0.47222,
+      "shape": "radial",
+      "rx": 0.05364,
+      "ry": 0.08148,
+      "image": "31ce2d8d09cfbe7c72ee477e.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "up-r"
+      ],
+      "x": 0.86458,
+      "y": 0.359259259,
+      "shape": "radial",
+      "rx": 0.04583,
+      "ry": 0.09537,
+      "image": "755639c07bbc2d62442f450e.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "down-r"
+      ],
+      "x": 0.86458,
+      "y": 0.585185185,
+      "shape": "radial",
+      "rx": 0.04583,
+      "ry": 0.09537,
+      "image": "912f2967ba4716ba5921369c.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "left-r",
+        "up-r"
+      ],
+      "x": 0.78229,
+      "y": 0.325925926,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "right-r",
+        "up-r"
+      ],
+      "x": 0.946875,
+      "y": 0.325925926,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "left-r",
+        "down-r"
+      ],
+      "x": 0.78229,
+      "y": 0.618518519,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "right-r",
+        "down-r"
+      ],
+      "x": 0.946875,
+      "y": 0.618518519,
+      "shape": "rect",
+      "rx": 0.03646,
+      "ry": 0.06481,
+      "image": "",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "a"
+      ],
+      "x": 0.83854,
+      "y": 0.814814815,
+      "shape": "radial",
+      "rx": 0.05,
+      "ry": 0.08889,
+      "image": "0ad0dd6d68528001bc741261.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "b"
+      ],
+      "x": 0.73021,
+      "y": 0.888888889,
+      "shape": "radial",
+      "rx": 0.05,
+      "ry": 0.08889,
+      "image": "c114a2745e9e68751a9d5057.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "lt"
+      ],
+      "x": 0.02917,
+      "y": 0.41852,
+      "shape": "rect",
+      "rx": 0.05208,
+      "ry": 0.09259,
+      "image": "0ba21b2ce080b2e4438c88ae.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "lt"
+      ],
+      "x": 0.59792,
+      "y": 0.943625,
+      "shape": "rect",
+      "rx": 0.05208,
+      "ry": 0.09259,
+      "image": "5c17b8d0c89f8aba850f8f29.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "rt"
+      ],
+      "x": 0.97083,
+      "y": 0.81481,
+      "shape": "rect",
+      "rx": 0.05208,
+      "ry": 0.09259,
+      "image": "1b0cc95e631f81bba35eb663.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "start"
+      ],
+      "x": 0.9375,
+      "y": 0.15,
+      "shape": "rect",
+      "rx": 0.05,
+      "ry": 0.08889,
+      "image": "10aba5271c1513c1e54e9b28.png",
+      "stick": false,
+      "glow": false
+    },
+    {
+      "actions": [
+        "select"
+      ],
+      "x": 0.0625,
+      "y": 0.15,
+      "shape": "rect",
+      "rx": 0.05,
+      "ry": 0.08889,
+      "image": "1a731fa106bf3e77d318953d.png",
+      "stick": false,
+      "glow": false
+    }
+  ]
+}

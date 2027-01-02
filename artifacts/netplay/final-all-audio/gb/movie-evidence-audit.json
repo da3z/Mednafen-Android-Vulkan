@@ -1,0 +1,42 @@
+[
+  {
+    "order": "stock-first",
+    "attempt": 1,
+    "shared_input_records": 2409,
+    "movie_sha256": [
+      "756e370e461851f8397179b618fbe8cbe69149812d3fcbe752491f8c2b175496",
+      "67d55eafc59be096c319a35e65f41b1f0f319c542a620776164676129869c89a"
+    ],
+    "passed": true
+  },
+  {
+    "order": "stock-first",
+    "attempt": 2,
+    "shared_input_records": 509,
+    "movie_sha256": [
+      "9f447764ce34a895eb8f7be7f0b1a47263dc41891dd45e0e5f95ed88641d87d5",
+      "dc048a2c73baf328ddcf908f96cd188eeb7a204e4cc6326aa806afe68d9af662"
+    ],
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "attempt": 1,
+    "shared_input_records": 2473,
+    "movie_sha256": [
+      "b902504eb15e7511d194cb162a2be168c35c04fab34b5b12bc73a1959b6b2ec0",
+      "011a26630a9655fcfef1d5acb1fc25876e0506453386393380ca0ae3b71ff3f6"
+    ],
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "attempt": 2,
+    "shared_input_records": 523,
+    "movie_sha256": [
+      "875ed12a7005bd469d8a929cda2d9d6c62d49703fc9d3b46e8757a705f5c78d4",
+      "7c581b0ce429789eab4fbc2750108d41138aa490691eba2b1f5fc0e063cda911"
+    ],
+    "passed": true
+  }
+]

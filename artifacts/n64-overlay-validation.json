@@ -1,0 +1,198 @@
+{
+  "passed": true,
+  "apk_sha256": "8b8865a868d2c5513ed416087a874bd1c5a557f9c7e7688cd2369cde7fd6dc3e",
+  "checks": [
+    {
+      "name": "N64 supported and defaults off at 70% opacity",
+      "passed": true
+    },
+    {
+      "name": "Chosen Named N64 source",
+      "passed": true
+    },
+    {
+      "name": "Back menu keeps emulation running",
+      "passed": true
+    },
+    {
+      "name": "Accessibility unavailable; upper-display coordinate fallback",
+      "passed": true
+    },
+    {
+      "name": "Upper display in landscape 1920x1080",
+      "passed": true
+    },
+    {
+      "name": "Checkbox and opacity slider work",
+      "passed": true
+    },
+    {
+      "name": "Only N64 game controls exposed",
+      "passed": true
+    },
+    {
+      "name": "a reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "a releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "b reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "b releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "z reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "z releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "start reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "start releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "up reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "up releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "down reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "down releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "left reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "left releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "right reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "right releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "l reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "l releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "r reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "r releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "c_up reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "c_up releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "c_down reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "c_down releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "c_left reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "c_left releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "c_right reaches its exact native button bit",
+      "passed": true
+    },
+    {
+      "name": "c_right releases without sticking",
+      "passed": true
+    },
+    {
+      "name": "Analog axis direction (90, 0)",
+      "passed": true
+    },
+    {
+      "name": "Analog release centers the stick",
+      "passed": true
+    },
+    {
+      "name": "Analog axis direction (-90, 0)",
+      "passed": true
+    },
+    {
+      "name": "Analog release centers the stick",
+      "passed": true
+    },
+    {
+      "name": "Analog axis direction (0, 90)",
+      "passed": true
+    },
+    {
+      "name": "Analog release centers the stick",
+      "passed": true
+    },
+    {
+      "name": "Analog axis direction (0, -90)",
+      "passed": true
+    },
+    {
+      "name": "Analog release centers the stick",
+      "passed": true
+    },
+    {
+      "name": "N64 enable and opacity persist after restart",
+      "passed": true
+    },
+    {
+      "name": "Back menu keeps emulation running",
+      "passed": true
+    },
+    {
+      "name": "Accessibility unavailable; upper-display coordinate fallback",
+      "passed": true
+    },
+    {
+      "name": "Accessibility unavailable; upper-display coordinate fallback",
+      "passed": true
+    },
+    {
+      "name": "Overlay can be disabled",
+      "passed": true
+    }
+  ]
+}

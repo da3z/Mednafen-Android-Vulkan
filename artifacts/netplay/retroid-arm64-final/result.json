@@ -1,0 +1,100 @@
+{
+  "serial": "android16-device",
+  "display": 0,
+  "server": "gs.emu-land.net",
+  "port": 4046,
+  "passed": false,
+  "tests": [
+    {
+      "case": "nes",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\nes\\result.json",
+      "error": null
+    },
+    {
+      "case": "snes_faust",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\snes_faust\\result.json",
+      "error": null
+    },
+    {
+      "case": "gb",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\gb\\result.json",
+      "error": null
+    },
+    {
+      "case": "gba",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\gba\\result.json",
+      "error": null
+    },
+    {
+      "case": "md",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\md\\result.json",
+      "error": null
+    },
+    {
+      "case": "sms",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\sms\\result.json",
+      "error": null
+    },
+    {
+      "case": "gg",
+      "returncode": 1,
+      "passed": false,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\gg\\result.json",
+      "error": "Server commands not recorded within 30s: [1], expected [1, 2]"
+    },
+    {
+      "case": "pce",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\pce\\result.json",
+      "error": null
+    },
+    {
+      "case": "pce_fast",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\pce_fast\\result.json",
+      "error": null
+    },
+    {
+      "case": "pce_cd",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\pce_cd\\result.json",
+      "error": null
+    },
+    {
+      "case": "pce_fast_cd",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\pce_fast_cd\\result.json",
+      "error": null
+    },
+    {
+      "case": "psx",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\psx\\result.json",
+      "error": null
+    },
+    {
+      "case": "ss",
+      "returncode": 0,
+      "passed": true,
+      "report": "artifacts\\netplay\\retroid-arm64-final\\ss\\result.json",
+      "error": null
+    }
+  ]
+}

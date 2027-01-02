@@ -1,0 +1,5 @@
+// Mednafen - Multi-system Emulator.  GPL-2.0-or-later.
+#include <winuser.h>
+
+1 ICON "win-icon.ico"
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "win-manifest.xml"

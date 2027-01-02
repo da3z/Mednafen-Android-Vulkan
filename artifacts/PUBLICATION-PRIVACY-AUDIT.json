@@ -1,0 +1,20 @@
+{
+  "applied": true,
+  "files_scanned": 3689,
+  "files_changed": {},
+  "device_identifiers_replaced": 0,
+  "display_identifiers_replaced": 0,
+  "files_renamed": 0,
+  "field_redactions": {
+    "user_paths": 0,
+    "private_addresses": 0,
+    "mac_addresses": 0,
+    "email_addresses": 0
+  },
+  "secret_patterns_remaining": 0,
+  "notes": [
+    "System dumps reduced to public excerpts; full raw system logs are no longer retained.",
+    "Results and APK/state/movie hashes are unchanged; report text and paths are sanitized.",
+    "Author credits and third-party license notices are outside the redaction scope."
+  ]
+}

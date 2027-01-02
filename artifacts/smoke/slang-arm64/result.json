@@ -1,0 +1,86 @@
+{
+  "started": "2027-01-01T14:54:24.498429",
+  "serial": "android16-device",
+  "tests": [
+    {
+      "case": "nes",
+      "module": "nes",
+      "game": "Mega Man (USA).nes",
+      "args": [
+        "-force_module",
+        "nes",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Mega Man (USA).nes"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-145424-nes",
+      "passed": true,
+      "started": "2027-01-01T14:54:25.971613",
+      "pid": "17488",
+      "save_state": {
+        "compressed_bytes": 9030,
+        "raw_bytes": 186359,
+        "sha256": "e57f4ff6b658ddd5406aaecbc5b4297b556ef5a21c34950111fb59619927f272"
+      },
+      "native_main_finished": true,
+      "slang_preset": "/storage/emulated/0/Mednafen/shaders/crt/crt-guest-advanced.slangp",
+      "finished": "2027-01-01T14:54:49.476307"
+    },
+    {
+      "case": "psx",
+      "module": "psx",
+      "game": "Disney's Donald Duck - Goin' Quackers (USA).cue",
+      "args": [
+        "-force_module",
+        "psx",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Disney's Donald Duck - Goin' Quackers (USA).cue"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-145424-psx",
+      "passed": true,
+      "started": "2027-01-01T14:54:49.478308",
+      "pid": "17777",
+      "save_state": {
+        "compressed_bytes": 566933,
+        "raw_bytes": 3982220,
+        "sha256": "6c44a2e6b86c8683ee75e161971c0ca5e21f94df47307a8b4082222f0bcc3c38"
+      },
+      "native_main_finished": true,
+      "slang_preset": "/storage/emulated/0/Mednafen/shaders/crt/crt-guest-advanced.slangp",
+      "finished": "2027-01-01T14:55:13.310602"
+    },
+    {
+      "case": "ss",
+      "module": "ss",
+      "game": "Bulk Slash (English v1.001).cue",
+      "args": [
+        "-force_module",
+        "ss",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Bulk Slash (English v1.001).cue"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-145424-ss",
+      "passed": true,
+      "started": "2027-01-01T14:55:13.311601",
+      "pid": "18054",
+      "save_state": {
+        "compressed_bytes": 1496319,
+        "raw_bytes": 5489841,
+        "sha256": "49bdb4a5ff1ffb8c874fbdfc14b513917b025461c5452dc932b4ee3875d22ea9"
+      },
+      "native_main_finished": true,
+      "slang_preset": "/storage/emulated/0/Mednafen/shaders/crt/crt-guest-advanced.slangp",
+      "finished": "2027-01-01T14:55:37.192707"
+    }
+  ],
+  "passed": true,
+  "fixtures_only": false,
+  "abi": "arm64-v8a",
+  "model": "Retroid Pocket Duo",
+  "android_api": "36",
+  "display": 0,
+  "installed_apk_sha256": "ddf4185d5b178b95f337ea24d41cb3acb776c18b961b27dc45ca58fd416a288a",
+  "finished": "2027-01-01T14:55:37.194722"
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "order": "stock-first",
+    "phase": "connection-1",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\snes_faust\\stock-first\\opengl\\independent-captures\\connection-1\\001-slot2.mc",
+      "artifacts\\netplay\\final-all-audio\\snes_faust\\stock-first\\android\\independent-captures\\connection-1\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "0a3df1620c61236cb9c0bd2103b77e36a6b974d2d9c2489f55297d2b496b79da",
+      "22c847e6b574a736aedba4c96a5e65dcd94886974128cecb2e71d2c1d7ea751f"
+    ],
+    "state_body_sha256": [
+      "86bbb868ca23e83d8ef78710b0c206ecb4a0dfec276b9ad4c9caa35b5faf78bb",
+      "86bbb868ca23e83d8ef78710b0c206ecb4a0dfec276b9ad4c9caa35b5faf78bb"
+    ],
+    "core_sha256": "85b6ea229989911fa2021dc2e30ffc46f38c3d803ef28ca448c1b867db3c377b",
+    "passed": true
+  },
+  {
+    "order": "stock-first",
+    "phase": "connection-2",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\snes_faust\\stock-first\\opengl\\independent-captures\\connection-2\\001-slot2.mc",
+      "artifacts\\netplay\\final-all-audio\\snes_faust\\stock-first\\android\\independent-captures\\connection-2\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "42a795698fc2c11287c8ad7e1d274e350d8fe9b03aafec86d008bd4a4b4927e0",
+      "6134ac46e7722709d581a369f18bfb0bec754a43ed9bbaca64cd9e38e863c2d7"
+    ],
+    "state_body_sha256": [
+      "fcfbaba657da5a27ddd609eaecd1cda26d99735dad6203d0dae0ed89a8106f17",
+      "fcfbaba657da5a27ddd609eaecd1cda26d99735dad6203d0dae0ed89a8106f17"
+    ],
+    "core_sha256": "d5405626ffd542ad6fd392a4056da7af477cd48a0c18b4ff8a63808f37fa4127",
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "phase": "connection-1",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\snes_faust\\android-first\\opengl\\independent-captures\\connection-1\\001-slot2.mc",
+      "artifacts\\netplay\\final-all-audio\\snes_faust\\android-first\\android\\independent-captures\\connection-1\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "ceeb649a8dfd92a556360c2c35a270c7d7931f5e58e80ebe9ce6ef1cf9779e6e",
+      "2e4c56c51ee8c1814356adc20678a57f709163c1c98a9f480d65c525c01f3aeb"
+    ],
+    "state_body_sha256": [
+      "2690b326ba2f13584c1ab22f9999c4b8c6b1692d019e0ef077302560671d9457",
+      "2690b326ba2f13584c1ab22f9999c4b8c6b1692d019e0ef077302560671d9457"
+    ],
+    "core_sha256": "5cc05e70d09093df3ee3f8435e64530b28eaae2648d39b569451456f0fa58dcd",
+    "passed": true
+  },
+  {
+    "order": "android-first",
+    "phase": "connection-2",
+    "paths": [
+      "artifacts\\netplay\\final-all-audio\\snes_faust\\android-first\\opengl\\independent-captures\\connection-2\\001-slot2.mc",
+      "artifacts\\netplay\\final-all-audio\\snes_faust\\android-first\\android\\independent-captures\\connection-2\\001-slot2.mc"
+    ],
+    "file_sha256": [
+      "75329c96180c195805bbbb2e4483379f5f9cb8f36f358420b066838591eda73e",
+      "a1dfa0a57cb9e95426a79403ab320bc63583a9331ca0c89daf88df2d8c58a155"
+    ],
+    "state_body_sha256": [
+      "d6d162ee284048b02c75675272c034a1eb78b7357a32f94c2fc888fe3ccf2b9b",
+      "d6d162ee284048b02c75675272c034a1eb78b7357a32f94c2fc888fe3ccf2b9b"
+    ],
+    "core_sha256": "6dc8edb5bcad1e38266883c36535ea15d9794e1bcdede94fc4bee723ee0d7e8c",
+    "passed": true
+  }
+]

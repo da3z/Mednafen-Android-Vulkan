@@ -1,0 +1,336 @@
+{
+  "started": "2027-01-01T11:47:31.893576",
+  "serial": "android16-device",
+  "tests": [
+    {
+      "case": "nes",
+      "module": "nes",
+      "game": "Mega Man (USA).nes",
+      "args": [
+        "-force_module",
+        "nes",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Mega Man (USA).nes"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-nes",
+      "passed": true,
+      "started": "2027-01-01T11:47:35.187991",
+      "pid": "27199",
+      "save_state": {
+        "compressed_bytes": 9021,
+        "raw_bytes": 186359,
+        "sha256": "c2b31dca83c87de602d74d8e6a2b4209bad4d8fa796cd3318fbc648b52e78d50"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:47:45.702826"
+    },
+    {
+      "case": "snes",
+      "module": "snes",
+      "game": "Castlevania - Dracula X (USA).sfc",
+      "args": [
+        "-force_module",
+        "snes",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Castlevania - Dracula X (USA).sfc"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-snes",
+      "passed": true,
+      "started": "2027-01-01T11:47:45.703336",
+      "pid": "27401",
+      "save_state": {
+        "compressed_bytes": 38452,
+        "raw_bytes": 472421,
+        "sha256": "eccac51e2a42d51a9d76c95aa98fe5622de90df2f1d57a97636bfd2db6aa4773"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:47:56.283171"
+    },
+    {
+      "case": "snes_faust",
+      "module": "snes_faust",
+      "game": "Castlevania - Dracula X (USA).sfc",
+      "args": [
+        "-force_module",
+        "snes_faust",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Castlevania - Dracula X (USA).sfc"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-snes_faust",
+      "passed": true,
+      "started": "2027-01-01T11:47:56.284170",
+      "pid": "27576",
+      "save_state": {
+        "compressed_bytes": 126699,
+        "raw_bytes": 441687,
+        "sha256": "269f24d0a82a282f0bce4818d49d356500654107d1c348f86cfc2adcca5fdbe7"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:48:06.865115"
+    },
+    {
+      "case": "gb",
+      "module": "gb",
+      "game": "Black Bass - Lure Fishing (USA, Europe).gbc",
+      "args": [
+        "-force_module",
+        "gb",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Black Bass - Lure Fishing (USA, Europe).gbc"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-gb",
+      "passed": true,
+      "started": "2027-01-01T11:48:06.867147",
+      "pid": "27756",
+      "save_state": {
+        "compressed_bytes": 9874,
+        "raw_bytes": 121790,
+        "sha256": "a82423ca21bbb174b402d27ac53c92dcfe21368b95b3ea8e16be1e3463d3cc98"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:48:17.442015"
+    },
+    {
+      "case": "gba",
+      "module": "gba",
+      "game": "Sonic Advance (USA) (En,Ja).gba",
+      "args": [
+        "-force_module",
+        "gba",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Sonic Advance (USA) (En,Ja).gba"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-gba",
+      "passed": true,
+      "started": "2027-01-01T11:48:17.443187",
+      "pid": "27935",
+      "save_state": {
+        "compressed_bytes": 10716,
+        "raw_bytes": 686804,
+        "sha256": "fc76d6b817bc956cfeba5b5b574905b9aebf3c0746ca0b92126034e590f0599b"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:48:27.998422"
+    },
+    {
+      "case": "md",
+      "module": "md",
+      "game": "Side Pocket (USA).md",
+      "args": [
+        "-force_module",
+        "md",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Side Pocket (USA).md"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-md",
+      "passed": true,
+      "started": "2027-01-01T11:48:28.008709",
+      "pid": "28120",
+      "save_state": {
+        "compressed_bytes": 15937,
+        "raw_bytes": 361244,
+        "sha256": "3dd6722d88cc9782484a8b9f9ff05dedbb4ff0368cb70b6fcfa3f4f54b258c07"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:48:38.547519"
+    },
+    {
+      "case": "sms",
+      "module": "sms",
+      "game": "Sonic The Hedgehog (USA, Europe, Brazil) (En).sms",
+      "args": [
+        "-force_module",
+        "sms",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Sonic The Hedgehog (USA, Europe, Brazil) (En).sms"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-sms",
+      "passed": true,
+      "started": "2027-01-01T11:48:38.549519",
+      "pid": "28298",
+      "save_state": {
+        "compressed_bytes": 10899,
+        "raw_bytes": 243068,
+        "sha256": "71addaad3468f4a5178ec16a84a6310a560af047222c3974a689643d587e8087"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:48:49.180638"
+    },
+    {
+      "case": "gg",
+      "module": "gg",
+      "game": "Mappy (Japan).gg",
+      "args": [
+        "-force_module",
+        "gg",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Mappy (Japan).gg"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-gg",
+      "passed": true,
+      "started": "2027-01-01T11:48:49.182163",
+      "pid": "28481",
+      "save_state": {
+        "compressed_bytes": 4680,
+        "raw_bytes": 127852,
+        "sha256": "b366458a786662c7dae463968c74613bf032a27538036c01169fac74d27b92c4"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:48:59.751112"
+    },
+    {
+      "case": "pce",
+      "module": "pce",
+      "game": "Bomberman '93 (USA).pce",
+      "args": [
+        "-force_module",
+        "pce",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Bomberman '93 (USA).pce"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-pce",
+      "passed": true,
+      "started": "2027-01-01T11:48:59.823484",
+      "pid": "28664",
+      "save_state": {
+        "compressed_bytes": 19296,
+        "raw_bytes": 284092,
+        "sha256": "b342000bcbd8ad747be8abbfcf3644817dd1938212d0dfe010f8d6aa69f79cc3"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:49:10.384397"
+    },
+    {
+      "case": "pce_fast",
+      "module": "pce_fast",
+      "game": "Bomberman '93 (USA).pce",
+      "args": [
+        "-force_module",
+        "pce_fast",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Bomberman '93 (USA).pce"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-pce_fast",
+      "passed": true,
+      "started": "2027-01-01T11:49:10.386900",
+      "pid": "28840",
+      "save_state": {
+        "compressed_bytes": 15596,
+        "raw_bytes": 258716,
+        "sha256": "a6fa48117ec10b641d29c5b5b7718a69198e2138ab45655bd836af2abe373642"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:49:20.982982"
+    },
+    {
+      "case": "pce_cd",
+      "module": "pce",
+      "game": "Akumajou Dracula X - Chi no Rondo (Japan) (FABT, FACT).cue",
+      "args": [
+        "-force_module",
+        "pce",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Akumajou Dracula X - Chi no Rondo (Japan) (FABT, FACT).cue"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-pce_cd",
+      "passed": true,
+      "started": "2027-01-01T11:49:20.984493",
+      "pid": "29016",
+      "save_state": {
+        "compressed_bytes": 12498,
+        "raw_bytes": 619616,
+        "sha256": "c36e9d59da4ffe7768895de27b0652f4b75900d8364a961b9cfced89d2df3bb2"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:49:31.524571"
+    },
+    {
+      "case": "pce_fast_cd",
+      "module": "pce_fast",
+      "game": "Akumajou Dracula X - Chi no Rondo (Japan) (FABT, FACT).cue",
+      "args": [
+        "-force_module",
+        "pce_fast",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Akumajou Dracula X - Chi no Rondo (Japan) (FABT, FACT).cue"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-pce_fast_cd",
+      "passed": true,
+      "started": "2027-01-01T11:49:31.525571",
+      "pid": "29194",
+      "save_state": {
+        "compressed_bytes": 10750,
+        "raw_bytes": 593428,
+        "sha256": "1d7a5573a9e7845f99c252426bf7443a981b818261a0f86d904bcb39837c5b19"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:49:42.077125"
+    },
+    {
+      "case": "psx",
+      "module": "psx",
+      "game": "Disney's Donald Duck - Goin' Quackers (USA).cue",
+      "args": [
+        "-force_module",
+        "psx",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Disney's Donald Duck - Goin' Quackers (USA).cue"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-psx",
+      "passed": true,
+      "started": "2027-01-01T11:49:42.090189",
+      "pid": "29377",
+      "save_state": {
+        "compressed_bytes": 377731,
+        "raw_bytes": 3982220,
+        "sha256": "72f870c47b88048d45e2aafa71ebba9f465619778b06e79c9fd5eeb3bf7fb08b"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:49:52.736153"
+    },
+    {
+      "case": "ss",
+      "module": "ss",
+      "game": "Bulk Slash (English v1.001).cue",
+      "args": [
+        "-force_module",
+        "ss",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Bulk Slash (English v1.001).cue"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-114731-ss",
+      "passed": true,
+      "started": "2027-01-01T11:49:52.738689",
+      "pid": "29558",
+      "save_state": {
+        "compressed_bytes": 813595,
+        "raw_bytes": 5489841,
+        "sha256": "d6b5eca022f9181afd3c02081b2ec46903d9d9bc46f990c825e54a1d501640f8"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T11:50:03.737474"
+    }
+  ],
+  "passed": true,
+  "fixtures_only": false,
+  "abi": "arm64-v8a",
+  "model": "Retroid Pocket Duo",
+  "android_api": "36",
+  "display": 0,
+  "installed_apk_sha256": "3b06b75ec834f43932febef290dec4d8c8a905a3db30a0d1577d4314721ecac4",
+  "finished": "2027-01-01T11:50:03.739176"
+}

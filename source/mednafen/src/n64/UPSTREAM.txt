@@ -1,0 +1,13 @@
+ParaLLEl N64, https://git.libretro.com/libretro/parallel-n64
+Commit: 8fde4dac03cdfbe9eac640e9fc3ed0e41987820f
+parallel-n64.tar.xz is the complete, unmodified git archive of this commit.
+libretro.h is copied from libretro-common/include/libretro.h at that commit.
+Licenses and copyright notices are retained in the source archive.
+Mednafen integration: native MDFNGI module, statically linked core ABI.
+Build overlay: audio-state.inc is appended to audio_backend_libretro.c.
+It exposes the otherwise omitted audio cache to the native N64 save state.
+The upstream archive itself remains unchanged. Native room ABI: 3.
+legalize-rdp-bank.py legalizes storage-only SPIR-V constants without changing bits.
+restore-vi-clock.py serializes VI gamma-dither phase in reserved RDP state words.
+vulkan-bridge.inc negotiates an N64-private Vulkan device and reads back native
+frames for Mednafen surfaces, screenshots and per-system Slang processing.

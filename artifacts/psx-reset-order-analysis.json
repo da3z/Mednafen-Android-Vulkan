@@ -1,0 +1,14 @@
+{
+  "official_exe_sha256": "4ac5560a1f0f23de7e86cb8d3550ad06ec327242f7622852da09cafbf3a15bdf",
+  "rng_max_argument_file_offset": "0x18e119",
+  "rng_max_argument_virtual_address": "0x58ed19",
+  "nearby_machine_code": "000000410f95c1ffc00f94c04531c00fb6c089442420e88cf9ffff31c989c6ba50973100e87e53feff8b939c5d000039f00f4df04889d989b3745d0000e825fb",
+  "observed_order": [
+    "CalcSeekTime (consumes PSX_PRNG)",
+    "PSX_GetRandU32(0, 3250000)",
+    "signed max"
+  ],
+  "android_fix": "src/psx/cdc.cpp: explicitly sequence seek_time before reset_time",
+  "previous_apk_sha256": "05bac6f6536b0134a8875b3ab30661fbecf8b47c009e1f606daf0a647f1cd66b",
+  "fixed_apk_sha256": "220bb128a468a3f38b4b908966508413cc0e34452fc924aaee09d85745f1f2d1"
+}

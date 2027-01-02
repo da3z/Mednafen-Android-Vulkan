@@ -1,0 +1,73 @@
+{
+  "started": "2027-01-01T11:14:05.656568+00:00",
+  "server": "gs.emu-land.net",
+  "port": 4046,
+  "module": "psx",
+  "game": "roms\\Disney's Donald Duck - Goin' Quackers (USA).cue",
+  "serial": "android16-device",
+  "display": 0,
+  "game_sha256": "74b173fc189a784345d566d8946e2487cb3ffdbba0d5232135e8e374037f6c8e",
+  "reference_sha256": "4ac5560a1f0f23de7e86cb8d3550ad06ec327242f7622852da09cafbf3a15bdf",
+  "orders": [
+    {
+      "order": "stock-first",
+      "started": "2027-01-01T11:14:06.699666+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 1948,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 948,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T11:15:11.218338+00:00"
+    },
+    {
+      "order": "android-first",
+      "started": "2027-01-01T11:15:11.219848+00:00",
+      "connections": [
+        {
+          "attempt": 1,
+          "shared_input_records": 2038,
+          "manual_save_load": true,
+          "android_menu_open": true
+        },
+        {
+          "attempt": 2,
+          "shared_input_records": 665,
+          "manual_save_load": false,
+          "android_menu_open": true
+        }
+      ],
+      "audio": {
+        "android_enabled": true,
+        "android_volume": 100,
+        "desktop_volume": 0
+      },
+      "passed": true,
+      "finished": "2027-01-01T11:16:11.975561+00:00"
+    }
+  ],
+  "passed": true,
+  "sound_enabled": true,
+  "sound_volume": 100,
+  "desktop_sound_volume": 0,
+  "exercise_menu": true,
+  "abi": "arm64-v8a",
+  "model": "Retroid Pocket Duo",
+  "android_api": "36",
+  "installed_apk_sha256": "500310ff217ff3404e764e4e61a1657599ca7348e313ae877d31ce6c9ffda77a",
+  "finished": "2027-01-01T11:16:11.993593+00:00"
+}

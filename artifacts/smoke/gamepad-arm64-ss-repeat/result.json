@@ -1,0 +1,37 @@
+{
+  "started": "2027-01-01T14:16:44.296676",
+  "serial": "android16-device",
+  "tests": [
+    {
+      "case": "ss",
+      "module": "ss",
+      "game": "Bulk Slash (English v1.001).cue",
+      "args": [
+        "-force_module",
+        "ss",
+        "-filesys.path_firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/firmware",
+        "/data/user/0/org.mednafen.vulkan/files/fixtures/roms/Bulk Slash (English v1.001).cue"
+      ],
+      "home": "/data/user/0/org.mednafen.vulkan/files/smoke-20270101-141644-ss",
+      "passed": true,
+      "started": "2027-01-01T14:16:45.200172",
+      "pid": "8377",
+      "save_state": {
+        "compressed_bytes": 1285798,
+        "raw_bytes": 5489841,
+        "sha256": "98d5f2fb02b6ffe9c3d01c63c2420b24e931fa8f78d08b05d88010a7d9829d2e"
+      },
+      "native_main_finished": true,
+      "finished": "2027-01-01T14:16:56.149362"
+    }
+  ],
+  "passed": true,
+  "fixtures_only": false,
+  "abi": "arm64-v8a",
+  "model": "Retroid Pocket Duo",
+  "android_api": "36",
+  "display": 0,
+  "installed_apk_sha256": "500310ff217ff3404e764e4e61a1657599ca7348e313ae877d31ce6c9ffda77a",
+  "finished": "2027-01-01T14:16:56.150365"
+}

@@ -1,0 +1,8 @@
+{
+  "serial": "android16-device",
+  "installed_apk": "/data/app/~~hecNOp_KFclNWCnahOBsRg==/org.mednafen.vulkan-ehhtNEVYCMk71UxqqY2H0Q==/base.apk",
+  "installed_sha256": "ddf4185d5b178b95f337ea24d41cb3acb776c18b961b27dc45ca58fd416a288a",
+  "artifact_sha256": "ddf4185d5b178b95f337ea24d41cb3acb776c18b961b27dc45ca58fd416a288a",
+  "android_api": "36",
+  "passed": true
+}

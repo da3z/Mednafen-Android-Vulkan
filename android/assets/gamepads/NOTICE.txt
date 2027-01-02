@@ -1,0 +1,3 @@
+Gamepad CFG/PNG artwork supplied by the user from RetroArch overlays.
+Clean Outline, Flat and Named N64 layouts adapted to Mednafen input names. Original CFG paths are retained in profiles.json.
+Only landscape game controls are imported. No firmware or game images are included.

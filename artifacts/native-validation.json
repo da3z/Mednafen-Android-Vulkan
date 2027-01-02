@@ -1,0 +1,96 @@
+{
+  "ndk": "27.3.13750724",
+  "api": 28,
+  "sdl_hidapi": true,
+  "apk_sha256": "ddf4185d5b178b95f337ea24d41cb3acb776c18b961b27dc45ca58fd416a288a",
+  "abis": {
+    "arm64-v8a": {
+      "libmain.so": {
+        "bytes": 20716184,
+        "sha256": "9c74bb33dab909faa6c52fb43db9aa27cf0107f84e10bc3fe77a2de373eed475",
+        "load_alignments": [
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libSDL2.so",
+          "liblog.so",
+          "libandroid.so",
+          "libdl.so",
+          "libm.so",
+          "liblibrashader_capi.so",
+          "libc++_shared.so",
+          "libc.so"
+        ],
+        "exports_verified": [
+          "SDL_main",
+          "Java_org_mednafen_vulkan_MednafenActivity_nativeCommand",
+          "Java_org_mednafen_vulkan_MednafenActivity_nativeGamepadInfo",
+          "Java_org_mednafen_vulkan_MednafenActivity_nativeTouch"
+        ]
+      },
+      "libSDL2.so": {
+        "bytes": 1263744,
+        "sha256": "38ca559082faa15380d2a4d92d57540b89f2511ebc6b07946805e4134e311db9",
+        "load_alignments": [
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libm.so",
+          "libOpenSLES.so",
+          "libdl.so",
+          "liblog.so",
+          "libandroid.so",
+          "libGLESv1_CM.so",
+          "libGLESv2.so",
+          "libc++_shared.so",
+          "libc.so"
+        ],
+        "exports_verified": [
+          "Java_org_libsdl_app_HIDDeviceManager_HIDDeviceRegisterCallback",
+          "Java_org_libsdl_app_HIDDeviceManager_HIDDeviceReleaseCallback"
+        ]
+      },
+      "libc++_shared.so": {
+        "bytes": 1292904,
+        "sha256": "f4e1e97c1943e60311e47e8b024d78f5b3b7229b3ccc65feb33af83d6025a670",
+        "load_alignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ],
+        "exports_verified": []
+      },
+      "liblibrashader_capi.so": {
+        "bytes": 9609424,
+        "sha256": "7a5240220b9226129f514400e72956e8a4df2d2d1a96ac9fbfe72563038f1cac",
+        "load_alignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libc++_shared.so",
+          "libdl.so",
+          "libm.so",
+          "libc.so"
+        ],
+        "exports_verified": [
+          "libra_preset_create",
+          "libra_vk_filter_chain_create",
+          "libra_vk_filter_chain_frame"
+        ]
+      }
+    }
+  }
+}

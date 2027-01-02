@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "NES defaults off",
+      "passed": true
+    },
+    {
+      "name": "Menu keeps SDL running",
+      "passed": true
+    },
+    {
+      "name": "NES enabled on upper 1920x1080 screen",
+      "passed": true
+    },
+    {
+      "name": "Opacity slider works",
+      "passed": true
+    },
+    {
+      "name": "NES touch reaches actual emulated port",
+      "passed": true
+    },
+    {
+      "name": "Touch released without stuck buttons",
+      "passed": true
+    },
+    {
+      "name": "NES settings persist after process restart",
+      "passed": true
+    },
+    {
+      "name": "PSX defaults independent from NES",
+      "passed": true
+    },
+    {
+      "name": "Menu keeps SDL running",
+      "passed": true
+    },
+    {
+      "name": "PSX clean outline with sticks",
+      "passed": true
+    },
+    {
+      "name": "PSX left stick reaches DualShock axes",
+      "passed": true
+    },
+    {
+      "name": "DualShock selected explicitly by test",
+      "passed": true
+    },
+    {
+      "name": "PSX right stick reaches DualShock axes",
+      "passed": true
+    },
+    {
+      "name": "PSX hide sticks button",
+      "passed": true
+    },
+    {
+      "name": "PSX hidden sticks persist after restart",
+      "passed": true
+    },
+    {
+      "name": "PSX show sticks button",
+      "passed": true
+    },
+    {
+      "name": "PSX changes do not overwrite NES settings",
+      "passed": true
+    },
+    {
+      "name": "Menu keeps SDL running",
+      "passed": true
+    },
+    {
+      "name": "Menu keeps SDL running",
+      "passed": true
+    },
+    {
+      "name": "Overlay can be disabled again",
+      "passed": true
+    }
+  ],
+  "apk_sha256": "ddf4185d5b178b95f337ea24d41cb3acb776c18b961b27dc45ca58fd416a288a"
+}

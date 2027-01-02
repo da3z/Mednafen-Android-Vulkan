@@ -1,0 +1,26 @@
+
+tools/official64/mednafen.exe:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000000401000 <.text>:
+  58ece8: c7 83 80 5d 00 00 00 00 00 00	movl	$0x0, 0x5d80(%rbx)
+  58ecf2: c7 83 9c 5d 00 00 00 00 00 00	movl	$0x0, 0x5d9c(%rbx)
+  58ecfc: 41 0f 95 c1                  	setne	%r9b
+  58ed00: ff c0                        	incl	%eax
+  58ed02: 0f 94 c0                     	sete	%al
+  58ed05: 45 31 c0                     	xorl	%r8d, %r8d
+  58ed08: 0f b6 c0                     	movzbl	%al, %eax
+  58ed0b: 89 44 24 20                  	movl	%eax, 0x20(%rsp)
+  58ed0f: e8 8c f9 ff ff               	callq	0x58e6a0 <.text+0x18d6a0>
+  58ed14: 31 c9                        	xorl	%ecx, %ecx
+  58ed16: 89 c6                        	movl	%eax, %esi
+  58ed18: ba 50 97 31 00               	movl	$0x319750, %edx         # imm = 0x319750
+  58ed1d: e8 7e 53 fe ff               	callq	0x5740a0 <.text+0x1730a0>
+  58ed22: 8b 93 9c 5d 00 00            	movl	0x5d9c(%rbx), %edx
+  58ed28: 39 f0                        	cmpl	%esi, %eax
+  58ed2a: 0f 4d f0                     	cmovgel	%eax, %esi
+  58ed2d: 48 89 d9                     	movq	%rbx, %rcx
+  58ed30: 89 b3 74 5d 00 00            	movl	%esi, 0x5d74(%rbx)
+  58ed36: e8 25 fb ff ff               	callq	0x58e860 <.text+0x18d860>
+  58ed3b: 80 bb 78 5d 00 00 01         	cmpb	$0x1, 0x5d78(%rbx)

@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "Menu does not pause SDL",
+      "passed": true
+    },
+    {
+      "name": "Save changes independently from legacy load slot 2",
+      "passed": true
+    },
+    {
+      "name": "Load changes independently from save slot 3",
+      "passed": true
+    },
+    {
+      "name": "Menu does not pause SDL",
+      "passed": true
+    },
+    {
+      "name": "Menu does not pause SDL",
+      "passed": true
+    },
+    {
+      "name": "Separate save 4 and load 3",
+      "passed": true
+    },
+    {
+      "name": "Load action restores slot 3 while save selector remains 4",
+      "passed": true
+    },
+    {
+      "name": "Menu does not pause SDL",
+      "passed": true
+    },
+    {
+      "name": "Load wraps 9 to 0 without changing save",
+      "passed": true
+    },
+    {
+      "name": "Menu does not pause SDL",
+      "passed": true
+    },
+    {
+      "name": "Both selections persist across process restart",
+      "passed": true
+    }
+  ],
+  "apk_sha256": "609ca518ff3f8eb1a96be990290194c0fd6457a5bd1011f078d8dbbd9c93095e",
+  "device": "Retroid Pocket Duo, Android 16 ARM64, upper display",
+  "test_core": "gb",
+  "native_libraries_unchanged_from_netplay_tested_apk": true,
+  "netplay_tested_apk_sha256": "8b8865a868d2c5513ed416087a874bd1c5a557f9c7e7688cd2369cde7fd6dc3e",
+  "scope": "Independent selector changes, wraparound, actual save slots 3/4, exact loaded state 3 with save selector 4, process restart and menu SDL state. Network matrix was not repeated for this Java-only update."
+}
